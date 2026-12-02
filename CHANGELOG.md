@@ -2,6 +2,23 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.1.3 (2 December 2026) Every object in its place
+
+- Nothing floats: hundreds of pieces on all three maps now rest on something or hang from something (tables, benches, pipes, gauges, laundry, ropes, crane hooks, the ship's wheel, snow, rubble).
+- What you see is solid, for you and for the dead: objects you could walk through have collision, and the Undertow's ramps are solid underneath.
+- No more getting round a bought door by jumping a low wall or a drop on the Exchange; the Undertow's studio can only be entered through its door.
+- Zombies come from the windows and floors around you, close in from all sides, and the ones left far behind come round again.
+- Zombies climb through windows in one smooth movement, rip the boards off for you to see, and boards you put back fly into place.
+- Crawlers are made, not sent: a grenade or a heavy round to the legs.
+- Shotguns hit hard up close, rifles and snipers shoot through several zombies, pistols through one; bigger muzzle flashes.
+- Grenades go off in a real fireball with smoke and a jolt you feel.
+- Perk machines stay dark until the power is on, stand with their backs to a wall, and each map has one of each, with Lifeline in the first room.
+- Wall guns sit in cages with a folding gate that opens the first time you buy.
+- In co-op the game pauses when everyone pauses; the fallen come back as the round ends; the game ends only when nobody is left standing.
+- Doors close fully, with no gap between the leaves; posters no longer hide half behind machines.
+- An endless sound on the Undertow and a shake with a loud thump when sprint-jumping are fixed. Odile has a new voice.
+- The gun preview shows the whole gun.
+
 ## 1.1.2 (1 December 2026) Doors open again
 
 - Doors and gates can be opened again (1.1.1 wrongly treated every door as hidden behind itself).
