@@ -2,6 +2,11 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.1.5 (2 December 2026) Every room gets its dead
+
+- Places no door leads into wake up as soon as you walk in: the dead climb out of the ground there, come through those windows and drop through the Exchange tower's broken ceiling. Before, they never did (the Exchange's tower, bell loft, street, alley, choir, telegraph and operators' rooms; the Array's quay, cliff walk, boat shed, chapel hut, battery, ice cave and dish tower; the Undertow's decks, bow, crane, engine room, pump room, captain's cabin, gate and keel tunnel).
+- Holding out in one of those places no longer drags a round out: the last of the dead come round to you instead of taking minutes to arrive.
+
 ## 1.1.4 (2 December 2026) Holes in the ceiling, a post you can find
 
 - Fallen ceilings make sense: the rubble lies under the hole it came through (the Exchange lobby, the vault stairs, the tower and the church roof), and the dead drop in through those holes.
