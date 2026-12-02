@@ -2,6 +2,26 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.1.1 (1 December 2026) Perk machines, honest gunplay, a clearer map
+
+- Shots leave from where you aim: sights, crosshair and bullets agree, and shots at point-blank range hit. Spread is tighter and the crosshair shows the real spread.
+- No crosshair while aiming down the sights. The Garrison's rear sight no longer blocks the view.
+- The Lenz is held by its grip with both hands, not by the magazine.
+- You can only buy, open or use what you can actually see: no more wall buys through walls.
+- Knifing a zombie without stepping back now costs you: a blade staggers it once, then it swings.
+- Window boards fit their windows, the crossbars are gone, and the dead climb through more slowly.
+- Fewer flickering surfaces, no floating rubble, nothing standing in front of zombie windows.
+- The dead dig out of the ground with earth and splinters flying, out of your sight where they can, instead of popping up.
+- Perks are vending machines: each has its own colour, picture and plain name (Tough Hide, Quick Hands, Deep Breath, Lifeline, Sharp Blade, Shockwave, Third Weapon, Wildfire, Thorns, Deep Pockets). Buy one and you pop a tin and drink it.
+- Round pickups have plain names and float with their picture and name: Resupply, Revive All, Blackout, Pay Day, On the House, Heal Up, Bounty Round, Double Pay, Untouchable.
+- Each map's main quest sends a free perk twice along the way, and finishing it gives everyone every perk.
+- The weapon tube sends a green light up from its station, the screen points to it, and a banner names the room when it moves.
+- Teammates' names show over their heads, through walls, small and faint when they are in plain view.
+- Gates are barred so you can see where they lead; the cellar gate hangs in a frame at the head of the stairs.
+- Props face the room: stoves, benches, cabinets and shelves no longer face the wall.
+- The wall-buy cages lost their extra bars.
+- Settings: changing a key no longer jumps the list to the top, and the mouse wheel scrolls the page instead of moving sliders.
+
 ## 1.1.0 (1 December 2026) Cleaner menus, the gun bench, fairer fights
 
 - "Close the line" is now simply "Exit game".
