@@ -2,6 +2,11 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.1.2 (1 December 2026) Doors open again
+
+- Doors and gates can be opened again (1.1.1 wrongly treated every door as hidden behind itself).
+- You have to stand next to a wall gun, machine or door to use it; the reach was far too long.
+
 ## 1.1.1 (1 December 2026) Perk machines, honest gunplay, a clearer map
 
 - Shots leave from where you aim: sights, crosshair and bullets agree, and shots at point-blank range hit. Spread is tighter and the crosshair shows the real spread.
