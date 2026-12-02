@@ -2,6 +2,20 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.1.4 (2 December 2026) Holes in the ceiling, a post you can find
+
+- Fallen ceilings make sense: the rubble lies under the hole it came through (the Exchange lobby, the vault stairs, the tower and the church roof), and the dead drop in through those holes.
+- The requisition post (the random weapon) is a proper machine: a sign with a question mark and gun outlines, a dial, and a hatch that opens with your gun on it. It is solid, and never in a start room.
+- Brass tubes join the posts across each map. When the post moves, wires come down from a ring of light and take it away, then lower it at its next station; an empty station keeps a heap of gears and cut wire.
+- Every start room has a network board on the wall: a plan of the stations, and a brass capsule that runs to where the post is now.
+- Map edges: the Array's dock is a stone quay wall with fenders, bollards and a ladder, and the cliffs end in rocks at the water. The Undertow's quays have tyre fenders, ladders and rocks, and the yard fence stands on the quay instead of over the mud.
+- The Undertow's pier posts are solid and reach up to the deck.
+- Players have smoother, more natural faces; the dead keep their rough skin.
+- The suppressor is a proper steel can; sights and a barrel that did not fit the revolver are no longer offered on it.
+- More floating things fixed on every map: church banners, pew kneelers, the ship's wheel, the yard propeller, the crew mess benches, a cornice, weeds, notices and loose junk.
+- Doors can no longer be got round on any map: jumps over low walls, fences and a canvas barrier on the Array, the walk along its west edge rocks, the jump from the Exchange's choir-loft stair into the crypt and the Undertow's yard and workshop routes are all closed, without blocking windows, spawns or wall guns.
+- Laundry hangs from its lines, and the Array's network board hangs clear of the coat rack.
+
 ## 1.1.3 (2 December 2026) Every object in its place
 
 - Nothing floats: hundreds of pieces on all three maps now rest on something or hang from something (tables, benches, pipes, gauges, laundry, ropes, crane hooks, the ship's wheel, snow, rubble).
