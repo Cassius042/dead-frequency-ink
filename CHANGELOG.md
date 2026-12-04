@@ -2,6 +2,28 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.1.7 (3 December 2026) All 47 reports
+
+- No invisible walls anywhere. Every way round a door you have not bought is closed with something you can see: barricades, boarded-up doorways, spiked railings, walls and fences, on all three maps. Railings can no longer be walked along.
+- The hole in the Exchange lobby ceiling is torn and jagged, with boards sticking out, and matches the rubble under it. The Undertow's hull breach is torn open the same way.
+- Nothing you can see can be walked through: perk machines, lockers, power boxes, traps, doors, the phone booths and railings are solid, and so are the Undertow's windlass and the wreckage in the captain's cabin.
+- Machines, lockers, power boxes and traps stand back against their walls. The shock trap is a unit on the wall.
+- Boxes, barrels, benches, sandbags and cases that stood in the way are moved to walls and corners on all three maps.
+- Doors fill their doorways, with no gap at the top. Wall-gun cage gates line up with their cages.
+- Exchange: the drop in the stairwell is boarded over and opens when you buy it. The courtyard gate wall meets the building and the street's east end has its wall. The switchboards stand back to back, the pews face the altar, the chandelier hangs from the roof beams, the tower stair can be climbed, and the stray gravestone is gone. The page and the meal lie on the desks, the stove has a chimney, the cellar gate fills its frame, and the telegraph room's desk and cabinet stand against the walls with nothing inside anything else.
+- Array: the chapel pews face the altar, and the washing line in the crew hut runs to the wall instead of hanging straight down.
+- The network board in the start room is a proper plan of the map, with numbered stations, a key and the names of the places.
+- The crew's faces are smooth, without the bumps, and the framed pictures on the walls are now old sepia photographs of people from the town.
+- The aperture sight, the reflector sight and the scopes look like real ones and sit on proper mounts.
+- The workbench shows the whole gun when you arrive, before you pick the part to change.
+- Explosions blow off legs: zombies with enough health left crawl on.
+- Running and sprinting no longer shake the view or make a loud rattle.
+- Zombies come in through the windows nearest to you instead of heading back to where they started.
+- Zombies that have to go the long way round to reach you, such as up the Undertow's gangway stair, keep coming. Before, the game took them for stuck and sent them back to where they rose, again and again, and the round dragged on.
+- F8 opens one simple form: write what is wrong or what you would like, and it is kept.
+- F9 in a match opens test tools for the host: hold the dead, clear them, add scrip, skip to the next round, turn the power on, open the doors, refill ammo, and not go down. A match where they are used earns nothing.
+- A new icon: three red signal lines over DF.
+
 ## 1.1.6 (3 December 2026) Press F8 to report
 
 - Press F8 anywhere in the game to write down something that is wrong or something you would like changed. A picture of the screen and where you stand are kept with it, on your computer, in the game's reports folder.
