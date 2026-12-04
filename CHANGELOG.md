@@ -2,6 +2,75 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.1.8 (3 December 2026) All 108 reports
+
+- You can lie down: Z (or hold crouch on a pad) to go prone, jump or sprint to get up, crouch to rise to a crouch. Lying down is slow but steadies your aim; you cannot get up under something low.
+- Bipods work: with a Folding Bipod fitted, aiming lying down, or with a sill, crate or wall top just under the muzzle, plants it and the gun barely kicks.
+- Zombies climb onto tables, altars and ledges to reach you; there is no spot they cannot get to.
+- Crows, choirs and every other special find their way round walls and through doors instead of flying through walls.
+- Before a door is bought, zombies come only through the start room's windows.
+- Wall guns are dealt at random each match; the start room's is always a pistol.
+- Buying either way into an area opens every door into it.
+- Backing away is slower, so zombies catch someone knifing while walking backwards.
+- Running out of breath no longer flicks sprint on and off with the shake and sound.
+- The screen edges go redder when you are hurt.
+- The ring of sharp shadow round your character is gone.
+- Alone, when you go down the match ends at once with a failure screen; "Return to lobby".
+- The bestiary fills: the first of each kind to fall in your match is written up, with how many you have put down.
+- Challenges show how many of the book you have done, the nearest to done first, and what each one unlocks.
+- Zombies no longer lunge through a door or past you; one that loses you never appears behind you from nowhere.
+- Zombies at a window go after a player who is outside instead of waiting there.
+- Zombies climb stairs with a machine under them, and find their way back from anywhere they get stuck.
+- Zombies rising from the ground push up a mound of earth; debris from drops falls to the floor.
+- Barricades are built from lit planks and match the light around them.
+- Every pipe, conduit, cable, wire and rope is fixed at both ends; a build check carries short ones on into the wall or takes them out.
+- Wall lamps and gauges sit flat on their walls.
+- Pictures, boards and signs keep inside the wall band, clear of trim, pillars and each other.
+- No more random planks on walls; floor planks never go through walls.
+- Wall props keep off furniture and machines.
+- The army lorries are rebuilt in detail.
+- Ceilings are solid from below; you cannot jump through them.
+- Machines, gun cages and posts stand against walls, never before a window or a doorway, and level; the build lists any that do not, checking each one where the game stands it, once in the editor and again on the finished map with its collision (all three maps: none wrong).
+- An etching machine set into a wall comes out of it, and stops at the first thing across its back (a plinth, a bulge of rock) instead of sinking into it.
+- Requisition posts stand flat on their walls (two on the Array, four on the Undertow stood a hand or more off them).
+- Papers and litter lie on the ground instead of floating over it.
+- Lamp posts have their heads on.
+- Exchange: the network board is redrawn: every room named on the plan, no key, the open post lit, no tube coming out of it.
+- Exchange: the cellar drop is back under the stairs; the cellar stairs go down into the open vault.
+- Exchange: lobby bench off the wall, the hall desk against the wall with its page on it.
+- Exchange: removed: the shelf under the wall of sockets, the big lamp board in the hall, the three switchboard desks upstairs.
+- Exchange: the "Saint-Aubrey Exchange" sign fits between the windows.
+- Exchange: the tube to the operators' post no longer runs up in front of a window.
+- Exchange: cots stand on folding legs.
+- Exchange: the nave's and the street's etching machines stand against walls; the bell loft's press is clear of the belfry arch and of its wall.
+- Array: the network board hangs higher, with no gap under it.
+- Array: the flask's pedestal and cradle are where the flask is.
+- Array: the crane cab has a roof and a beacon.
+- Array: boarded doorways that looked buyable are wall.
+- Array: removed: the mess table by the gun, the corridor boxes, the radio room shelf and doubled desk, the barrels on the way to the cellar, the street pole, the cliff-walk box huts, the dish tower ladder and grey box.
+- Array: chapel altar and boxes against the walls.
+- Array: filing cabinet in its corner.
+- Array: dish tower railings join and stand on the stairs.
+- Array: the map's edge is a double row of rock.
+- Array: battery: lockers and boxes moved, pipes connected.
+- Array: snow patches even; no snow bank where a machine, a cage or a crate stands against a wall, the ground made up level under it.
+- Array: the press wheel sits on its shaft.
+- Array: no snow drift or crate before a machine's face (the dock, the boat shed); the yard's and the dock's etching machines stand against walls (the yard's against the generator hall); the battery's gun cage stands on the concrete between the hut windows, not on the snow bank.
+- Undertow: the jib's boarded end is a door you can buy, down to the bridge deck.
+- Undertow: shuttered doorways are windows over a sill, so they no longer look like doors.
+- Undertow: the workshop: benches against the walls facing in, the shelf on the wall, gas bottles stood in the corners, one bench gone, the shock unit off the window.
+- Undertow: fences and the workshop's walls go down into the ground: no gaps under them, no light under the walls.
+- Undertow: the houses past the yard stand behind the fence on the ground.
+- Undertow: the mud's edge is a bank of rock.
+- Undertow: the gap at the slip's corner is closed; the yard's ground runs on under the boundary fences, with no slot along their foot; the pump room gallery reaches its wall.
+- Undertow: the gun cage on the slip stands on a level pad as wide as the cage; the deck's gun cage, the galley's cage and machine and the deck's post are off the windows.
+- Undertow: etching machines: the captain's along the cabin wall, not turned into its corner; the stern's against the deckhouse, not in the curve of the stern; the hold's and the engine room's on the floor against a wall, not on the gantries with their backs over the gap to the hull; the main deck's and the foredeck's against the bulwark; the bridge press out of the console behind it; the captain's filing cabinet out from before his machine; the beach gun cage clear of the boardwalk steps.
+- Undertow: the bow's bulwarks no longer stop you 0.7 m short of them (their collision stood inside the plates, an invisible wall).
+- Undertow: antenna and mast stays are made fast to the masts and to eyes on the roof and deck; the jib's truss joins up; wires go into the lamp posts.
+- Undertow: puddles lie on the decks.
+- Undertow: the galley hood has its flue and hangers.
+- Undertow: removed: the rope over the stern, a container and a standing hull plate in the yard, the crew mess bookcase, the deck ventilators, the debris by the galley machine.
+
 ## 1.1.7 (3 December 2026) All 47 reports
 
 - No invisible walls anywhere. Every way round a door you have not bought is closed with something you can see: barricades, boarded-up doorways, spiked railings, walls and fences, on all three maps. Railings can no longer be walked along.
