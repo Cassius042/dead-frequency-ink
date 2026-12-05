@@ -2,6 +2,26 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.2.0 (4 December 2026) The Graveforge, new weapons, events and the maps reworked
+
+- The Graveforge replaces the Press. Every gun has three stages of its own: Reforged (5,000: more damage and ammunition, a new name), Infused (10,000: an ability of its own) and Ascended (15,000: more of both, and a temper you can re-roll for 2,500). Throwables are never forged.
+- Each map wakes its Graveforge its own way: the Exchange's bells rung in the order of the switchboard tune, the Array's cipher wheels and steam valves, the Undertow's pumps and generator. The Founder speaks for the forge.
+- Forbidden Forging: a hidden fourth stage on every map, behind that map's hardest easter egg; it lasts the match.
+- Easter eggs on every map, from a message in a bottle and a whistle to a Morse key and a sealed crate, with rewards from a free Reforge to a camo; the game counts how many you have found.
+- Knife: a swipe and a lunge. It kills in one hit early on and needs more as the rounds go up; meleeing a horde stays hard.
+- The Kukri hangs on a wall on every map (3,000): your melee kills in one hit to about round 10. It cannot be forged.
+- New from the requisition post: the Spring Blade (hold out your melee and fire the blade; forged, it revives a downed teammate), the Etheric Projector, the Heliograph Rifle, the Grave Dowser, the Choirmaster and Fenwick's Poacher's Crossbow, whose bolts you pick back up.
+- Some guns come only from the post (the machine guns, the assault rifles, the heavy rifle and the drum gun). Each map has six wall guns; the start room's is always that map's cheap pistol (it was dealt at random and could be the 900 revolver).
+- Special zombies show what they are: a coloured edge and a sound just before they act (the hound's snarl, the swollen one's fuse, the drowned one's lunge, the crow's dive).
+- Special and boss rounds are events: an omen in the pause before, then the light and the fog change, a sting and the Operator's voice; live through it for a reward. Bosses come with a herald, a name and a health bar that shows their phases.
+- Every solid on the maps is closed and the walk grid no longer runs through them: the dead and the bots stop walking through walls, machines and furniture.
+- More walk-through spots closed: on the Array the yard's pines (their lowest boughs now start above your head) and the rocks at the yard's north edge (moved back behind it); on the Undertow the sea walls' rocks, the bridge's burnt console, the fog bell, the head of the quay stair, the lorry on the slip (it now lies along the slope) and the slip's cradle (it was tipped sideways), the beams over the stairs down from the deck and a pipe across the pump room gallery.
+- One etching machine per etching on every map.
+- Exchange: the square is a training ground round the monument, with lanes 3.3 m wide all round; the street joins the alley in one big ring; the tunnel under the square comes up in the crypt; the hall has a clear middle.
+- Array: the yard is two training grounds, round the radio mast with its fuel tanks and round the generator house; the north tunnel runs on to the dish base; the ice cave opens onto the cliff walk at its far end, with a gate to the cellar; the Cell hall door can be walked through (a gauge panel hung across it).
+- Undertow: smaller (the sea walls and the yard's back fence come in, and the gate compound is closed off). The port gangway is by the stern and a stair climbs the port side to the bridge deck, so the power and the Graveforge are about 75 m from the start (they were over 100). The bridge deck's walkway is wider, and the chart table no longer stands in front of the Graveforge. The yard's training ground circles a stack of containers and the crane's base; the mud's circles the wreck's propeller and rudder.
+- Fixed: the Ringer and the Bell Gun fire; bought doors swing open; the field set's hiss stops when you turn it off; looping sounds no longer start over every frame; the Array's Fog round thickens the fog; the Undertow's power can come on at last (its second switch is in the broadcast room, and the Studio door in front of it waited for the power, so the machines, the traps and the main quest there never started).
+
 ## 1.1.8 (3 December 2026) All 108 reports
 
 - You can lie down: Z (or hold crouch on a pad) to go prone, jump or sprint to get up, crouch to rise to a crouch. Lying down is slow but steadies your aim; you cannot get up under something low.
