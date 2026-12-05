@@ -22,9 +22,9 @@ Round-based co-operative survival horror for one to four players, drawn like a p
 chmod +x DeadFrequency-Setup.x86_64 && ./DeadFrequency-Setup.x86_64
 ```
 
-| ![The Exchange](shot_exchange.jpg) | ![The street](shot_street.jpg) |
+| ![Vrana Longwave, from the Mast's gallery](shot_vrana_gallery.jpg) | ![Vrana Longwave, the observatory](shot_vrana_observatory.jpg) |
 |---|---|
-| ![The Array](shot_array.jpg) | ![The Undertow](shot_undertow.jpg) |
+| ![Hollin Junction, the lever room](shot_junction_lever.jpg) | ![Hollin Junction, the yard](shot_junction_yard.jpg) |
 
 ## Play together
 
