@@ -2,6 +2,20 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.0 (5 December 2026) Two new maps: Hollin Junction and Vrana Longwave
+
+- Maps now come in categories. Holdout: a small map with guns, posts and a few doors; no power, no Graveforge, no quest; how long can you last? Expedition: a huge map with power, traps, the Graveforge, a weapon to build, secrets and a main quest with an ending.
+- The Exchange, the Array and the Undertow are stashed: hidden from the menu, nothing deleted, your records kept. They come back later, rebuilt.
+- New Holdout map, Hollin Junction: a lineman's cottage and a signal box at a moorland railway junction at night, in fog. Five areas and four doors, a cinder yard round the water tower, and the last stand in the signal box's glass lever room. The block bells ring "obstruction danger" at the start of every round. Its secrets: a song and two story pages.
+- New Expedition map, Vrana Longwave: a mountain valley round the Great Mast, where the Carrier was first heard. A railway halt, a workers' village with its chapel and school, the works, the dam and its turbine hall, a cold ridge with an observatory, three guy anchors, and the transmitter yard in the middle; a funicular climbs to the ridge.
+- Vrana's dam: the sluice and the turbine bring on the high tension (the funicular, the helix house and the Mast's lift), and the turbine's water fills the tailrace canal, the dry shortcut. The ridge is cold and slows everyone, except by the observatory's boiler once it is lit. In the storm, lightning strikes the Mast and burns the dead by its anchors, and the crew too: a crackle warns first.
+- The Jammer, Vrana's weapon to build: three parts found about the valley, its frame built on the transmitter hall's bench, then forged in the Graveforge. The dead are the Carrier's receivers, and its static is the one signal they cannot hear through.
+- Main quest, Dead Air: bring the high tension on, build and forge the Jammer, find the three call-book pages that hold the off-air code, clip the Jammer's lead to each anchor in the storm, then ride the lift to the gallery and take the station off the air. Something is still on the air.
+- New boss, the Announcer, the station's last voice. He breathes in before he screams: Jammer static in his horn while he breathes chokes him and leaves him open, and lightning down the Mast burns his horn out too. The scream hurts and throws whoever stands in front of it and calls more dead; once he is a third down, he calls the storm down on you.
+- Vrana's secrets: a song (the gramophone in the foreman's house, the music box in the school, the wireless in the receiver hut), the shift bells rung in the board's order, the Mast's three warning lamps shot out, story pages across the valley and the field set. Its Forbidden Forging opens when Dead Air ends.
+- New rewards: the Dead Air border (finish the quest), the Closedown title (the Announcer's challenges), the "Off the Air" telegram.
+- Both maps come from the new map generator: walls, doorways, areas, zombie entries, buys and set pieces are made from one plan that is measured before any geometry exists, and every build is checked: no way round a door, nothing floating, no walking through walls or machines, machines standing against walls, every place the crew can reach also reachable by the dead.
+
 ## 1.2.0 (4 December 2026) The Graveforge, new weapons, events and the maps reworked
 
 - The Graveforge replaces the Press. Every gun has three stages of its own: Reforged (5,000: more damage and ammunition, a new name), Infused (10,000: an ability of its own) and Ascended (15,000: more of both, and a temper you can re-roll for 2,500). Throwables are never forged.
