@@ -2,6 +2,28 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.1 (6 December 2026) Vrana finished, and its secrets kept secret
+
+- Hollin Junction is gone, as you asked (report 157). The Holdout heading comes back with a map that earns it.
+- Vrana has character now, district by district: the halt is railway (blue enamel signs, glazed tile, the ticket window, timetables, benches, the water crane, the semaphore, the stalled train), the village is lamplit plaster and timber, the works and the dam are the Bureau's green tile, meters, cable runs and danger plates, and the ridge is snow, skis and star charts (reports 159 and 160).
+- Every room is furnished for what it was: timetable cases and the ticket rack in the booking office, a dresser and the menu board in the canteen, tool boards in the workshops, meter panels in the works, the hymn board in the chapel, racks of spare insulators, hand lamps, skis and charts. Rules place them and keep the walkways clear.
+- The open ground is no longer empty: weeds, stones, hay, log piles and stacked timber in the fields and along the roads, churns, barrels, bins and crates against the yard walls (never where they would be a step over one), piers and copings on the walls, and the field walls are dry stone: coursed stones, through-stones, a cope of stones on edge and weeds along the foot (reports 159 and 160).
+- The tall rock faces are rock: the cutting behind the platform, the scree above the west field, the dam's flanks and the ridge's cliffs (14 m high, 120 m along the valley's north side) were smooth grey slabs. Now they are broken rock, the walls with a ragged top against the sky, scree and weeds at the foot and grass on the rocks that stand out, and nothing is hung on them (report 160).
+- The station road has its island at last: a kerbed island in the middle of the cobbles with a cast-iron lamp standard whose arms point the way out of the yard to the platform, the village lane, the goods yard, the compound, the works road, the funicular and the observatory, each on its district's enamel plate. Benches, a drinking fountain with its cup on a chain and a tub of dead flowers stand round it, and a stone trough fed through the wall stands by the meadow gate. The road and the compound have more stacked crates, kegs, timber, cable drums and drums to run between (report 160).
+- Every way in has one lamp, and none hangs in the air over a gate in a low wall. Manholes are where a street would have them, not strewn like litter.
+- Signs, plates and printed papers read the right way round. Every one drawn by the map's own kit was mirrored: the station name, the timetables, the danger plates, the meters, the names on the graves.
+- The anchor number plates stand on posts on the anchors' steps; they hung in the air beside them.
+- The grass shows: tufts in the fields, along the roads and at the foot of the walls were drawn but never seen, and the pines on the slopes had only half their boughs. Both are whole now.
+- Landmarks to steer by: the chapel tower with its clock and belfry, the works chimney, the tunnel portal where the line leaves the valley, the observatory's copper dome on the ridge, cottages along the lane, the dam's piers, and the Great Mast with its lamp housings, bracing, insulator strings on its guys and the steelwork under its gallery.
+- Light shows the way: a lamp beside every door in from the open (its name board stays clear above it) and over every buy outside, lamp standards at the gates, warm windows in every building, the Mast's red lamps always burning (steady on the high tension, flashing on the station's batteries), and lightning that lights the valley.
+- No dark rooms: every room has a hanging lamp for each 80 square metres of floor, lamps in tall halls reach the floor, and a lamp's own glass no longer blocks its light (the foreman's house and the booking office were nearly black).
+- The room with the post is lit from its middle by a green enamel lamp, so a look through a door tells you where the post is (report 156).
+- No stand-in shapes: props are modelled things, not boxes and cylinders (report 158). The coal grab has its scoops, the lift its sheave on an axle, the vans' door rails their brackets.
+- Easter eggs and quests are secrets again: no guide, no quest line on the screen or the scoreboard, no step banners. The clues are in the world: letters, notes pencilled in margins, numbers on walls, a riddle on a rare telegram. A sting tells you when something worked.
+- Achievements for working them out: one for each easter egg on every map, one for each main quest, 21 new in all.
+- Vrana has one more secret.
+- Vrana is measured for walking: no wall gun more than 70 m and no post more than 110 m from anywhere you can stand.
+
 ## 1.3.0 (5 December 2026) Two new maps: Hollin Junction and Vrana Longwave
 
 - Maps now come in categories. Holdout: a small map with guns, posts and a few doors; no power, no Graveforge, no quest; how long can you last? Expedition: a huge map with power, traps, the Graveforge, a weapon to build, secrets and a main quest with an ending.
