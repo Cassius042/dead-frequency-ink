@@ -2,6 +2,11 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.2 (6 December 2026) The station road's field wall
+
+- From the spot of your report 160 the station road still looked bare: the new island is behind you there, and the field wall in front had nothing against it, because a barrel or a crate by a wall that low is a step over it. Low walls now get low things instead: old railway sleepers stacked with their chairs still on, a heap of road setts with the rammer left in front, sacks on a pallet. The station road, the village lane, the goods yard, the works road and the coal yard have them.
+- The station road has twice as many crates, kegs and timber stacks out in the open, and more weeds and stones between its cobbles. The way in from every gate stays clear.
+
 ## 1.3.1 (6 December 2026) Vrana finished, and its secrets kept secret
 
 - Hollin Junction is gone, as you asked (report 157). The Holdout heading comes back with a map that earns it.
