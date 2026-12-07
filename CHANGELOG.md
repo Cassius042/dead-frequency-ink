@@ -2,6 +2,31 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.3 (6 December 2026) More rooms, real guns, and hands that hold them
+
+- Vrana has more rooms and smaller ones, as you asked ("15 rooms or so"): 35 under a roof now. The halt alone has the booking hall, the booking clerk's office behind the ticket window, the parcels office, the lamp room, the signal box over the end of the line, the goods shed with the goods agent's office, and the funicular's booking hall and car hall.
+- The funicular is no longer a random lift found through the back of the goods shed (report 182): it has its own booking hall facing the west field, with the cars behind it.
+- No bare rooms (reports 168 and 182): wherever a big room still had open floor in its middle, it is furnished from its own kit: desks, tables and filing cabinets in the hall, carts, crates, benches and barrels in the loco shed, benches and crates in the workshop, tables and desks in the receiver hut and the observatory, and so on. A new check stops any build where a room of 60 square metres or more keeps a patch of floor more than 4 m from anything.
+- The start room always has four windows for the dead to come through (report 161).
+- Nothing hangs over anything else on a wall: the clock over the door's name board is gone, and a new check stops any build where two wall things overlap (report 162).
+- The ticket window is built into the wall between the booking hall and the clerk's office, and you can walk round behind it. Counters stand off their walls with the server's side behind them, open at both ends (report 163).
+- The requisition post never starts in the start room: the first is in the parcels office, one door out (report 164).
+- Every post's spot has its pipe, run up into the ceiling (report 165).
+- The light switches are where switches go: one beside each way in, its conduit down from the cable run, never over a window and never in a doorway where you walked through it (reports 167, 169, 170 and 171).
+- The tube map marks each post with a lamp in the middle of its room and the room's name over it, not on the room's wall (report 174).
+- The knife has no lunge any more (report 166).
+- Frag grenades take limbs rather than lives (report 172): 500 damage instead of 900, legs go anywhere inside nine tenths of the blast, both legs inside half of it, and an arm one time in two at the edge. Expect crawlers.
+- F8 pauses a squad's game too while the report is written: everybody waits until you send or close it (report 173).
+- Your teammates hold their guns (report 175): their hands close round the grip with a finger by the trigger and the thumb along the frame, and the left hand cradles the fore-end or wraps the right hand. They were open and splayed on every gun.
+- Real models, not blocky shapes (report 176 and your message about the guns). The Grave Dowser is a long target pistol now: a blued receiver with milled flats and an ejection port, a frame and a flat trigger guard, chequered walnut grip panels with brass medallion screws, the spirit vial in its brass cradle on top, an octagonal breech and a slim barrel with a swelled muzzle, the fork and the plumb-bob on their band. The Choirmaster is a wind chest in a case with fielded panels, gilt beads and stops, on a concave butt with a brass heel plate and a chequered grip. The projector has a bakelite grip, rivets, a gauge and a filler cap.
+- And across the armory: stocks are carved and rounded with a belly, not slabs, and their butt plates follow them; pistol grips are chequered or grooved; boxes and cases have rounded corners and proper bands (the Ringer, the Kiln, the Bell, the Jammer, the Lenz's magazine housing); the rifles' receivers are machined; the frag grenade is a turned shell with its rows of segments. More than 25 models changed.
+- The crossbow is new (reports 179 and 180): a poacher's crossbow with a carved stock, cheek piece and brass patch box, a rawhide prod with its bridles and stirrup, lock plates and a peep sight. Its reload is a real one: the bow comes down and in, your left hand hooks the string and draws it to the nut, takes a bolt from the belt and lays it in the rail.
+- The bowstring works: drawn to the nut while a bolt lies in the rail, it snaps forward and rings when you shoot, hangs straight while the crossbow is empty, and is pulled back through the reload. Your teammates' crossbows do the same, their left hand on the string.
+- The crossbow no longer says "low on ammunition" with a bolt in and more in your pouch; a one-shot weapon is low only when little is left in all (report 180).
+- E picks up your own bolts and blades from a step away (report 178).
+- The Grave Dowser's beam always shows where its round goes: bent to the dead one it found, straight when it found none (it used to come and go). The Choirmaster's chord shows its count: each shot in time lifts a glass bead out of the chest, the third rings the chord, and the chord now hits (400) as well as dazing. Dowser 150 a shot with a 38-degree search, Choirmaster 90 (report 177).
+- Crows are survivable (report 181): fewer of them a round, never more than two diving at one of you at a time, a screech a beat before each dive, three to five seconds between dives, and 9 a peck.
+
 ## 1.3.2 (6 December 2026) The station road's field wall
 
 - From the spot of your report 160 the station road still looked bare: the new island is behind you there, and the field wall in front had nothing against it, because a barrel or a crate by a wall that low is a step over it. Low walls now get low things instead: old railway sleepers stacked with their chairs still on, a heap of road setts with the rammer left in front, sacks on a pallet. The station road, the village lane, the goods yard, the works road and the coal yard have them.
