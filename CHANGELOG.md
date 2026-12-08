@@ -2,6 +2,19 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.5 (8 December 2026) Vrana filled in
+
+- The walls up the Dam stair and the Ridge steps no longer tower over you: a parapet at rail height, and over it iron bars you see and
+  shoot through. Nobody hops off the stairs any more than before.
+- Vrana is far less empty. The yards have about twice as much against their walls, and more standing in the open: crates, drums,
+  cable reels, stacks, kegs and timber, now also on the dam crest, the dam's east end, the high-tension yard and the ridge path, which
+  had next to nothing. Weeds, leaves and litter gather along the feet of the walls; the ground has puddles (it rains), mud, dead leaves
+  and drain grates.
+- The rooms have more on their floors, and fifteen more of them have furniture in the middle: tables and chairs in the canteen, desks
+  in the school and the offices, a luggage cart in the booking hall, crates and barrels in the stores, the vault and the shop.
+- The rock faces nobody could see (the ridge's and the reservoir's backs) are gone, which pays for the new detail: the frame rate is
+  what it was.
+
 ## 1.3.4 (8 December 2026) The forge takes your gun, and the dead get a fair fight
 
 - The Graveforge takes your gun (report 235). It leaves your hands (your other gun comes up, or none: the knife and grenades still work, and the screen says where your gun is) and goes in through the grate; wires of the tier's fire come out of the forge and wind round it, a burning front passes down it and leaves it in its new finish behind it, the wires let go, it is laid on the anvil, three hammer strikes, the quench. A forging takes 6 seconds now.
