@@ -2,6 +2,23 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.6 (8 December 2026) Fathom
+
+- A new map: Fathom, the Meridian Bureau's listening station on the seabed. You start in the dive room. A ring corridor runs round the
+  moon pool, where the diving bell hangs over the water, with the mess, galley, bunks, infirmary, listening and radio rooms, the
+  commander's office, the observation dome, the pump room, the battery room and the workshop off it. Nineteen rooms, every one with a
+  reason to open it.
+- Two airlocks lead out onto the open water: the reef, the wreck of a freighter, the Merrow's pen and the edge of the trench, one ring
+  of seabed round the station. Put on a diving dress at the airlock's rack before you go out. The gauge over your health shows its
+  air; out of it you choke. You move slower and jump floatier in the water, the world goes dark green-blue and muffled, and specks
+  drift past your helmet's port.
+- Out there: coral heads, rocks crusted with barnacles, kelp, torn plating and a boiler from the wreck, an anchor and its chain, old
+  mines still on their wires, spilled cargo, torpedoes, schools of fish overhead, and something large that sometimes passes beyond the
+  fence at the trench.
+- The Graveforge sleeps in the Merrow's pen: turn the power on in the battery room, then blow the Merrow's ballast at the valve by her
+  ladder.
+- The Bosun is Fathom's boss for now, and the Drowned climb out of the moon pool every fifth round or so.
+
 ## 1.3.5 (8 December 2026) Vrana filled in
 
 - The walls up the Dam stair and the Ridge steps no longer tower over you: a parapet at rail height, and over it iron bars you see and
