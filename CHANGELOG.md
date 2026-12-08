@@ -2,6 +2,38 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.4 (8 December 2026) The forge takes your gun, and the dead get a fair fight
+
+- The Graveforge takes your gun (report 235). It leaves your hands (your other gun comes up, or none: the knife and grenades still work, and the screen says where your gun is) and goes in through the grate; wires of the tier's fire come out of the forge and wind round it, a burning front passes down it and leaves it in its new finish behind it, the wires let go, it is laid on the anvil, three hammer strikes, the quench. A forging takes 6 seconds now.
+- The Graveforge is a showpiece now, in black iron, oxblood lacquer and gold leaf: dark and sealed until the map wakes it, then its doors open, the lamp bulbs round its portal come on one by one and chase, the rose window over the doors blazes and turns, the sight-glasses fill with fire, the signal masts on its roof throw violet arcs over the belfry and the bell tolls; all of it faster, and in the tier's colour, while it forges.
+- Each tier has its own finish over the whole gun: Reforged is engraved copper with scrollwork and medallions, Infused blued iron in a brass tracery with the spirit's veins glowing through it, Ascended black lacquer in gold-leaf rosettes, cracked with light in its temper's colour. The glow flows slowly through it.
+- A forged gun's rounds glow: a tracer in the tier's colour, a longer glow behind a rifle's, a flare where they land from Infused on, and the forge rings over the shot, a little more with each tier. The guns of light keep their own beams.
+- Ascended costs 20,000 (it was 15,000).
+- Each map has its own group of the dead, and no other: on Vrana the drowned come up out of the canal and the dam about every fifth round. The special rounds are no longer drawn at random, and there are no false alarms.
+- You can shoot and see through fences, railings and banisters (report 233); nobody walks through them, living or dead.
+- Traps close a way (report 218): each stands in a passage, a street or a hall, and its line runs wall to wall, so what follows you stops at it. Vrana's six are on the canal, the lane, the works road, the valve works, the foot of the dam and the east bank. Each has a switch on the wall either side, cabled to it, with the trap's symbol (report 213), and the map's plan fails if a trap is put where the dead can walk round it.
+- Knifing is a risk again (report 214): a knife does not hold the dead off; what it does not kill strikes back, and each blade has its own reach and recovery.
+- The dead come through the open door when you stand by it, not the window (report 215).
+- The power breaker's lever goes up to connect, as a breaker does (report 216); trap switches too.
+- Your friends reload, drink, use things and switch guns where you can see them (report 217).
+- Guns hit harder and carry more (reports 219 and 226): SMGs take about five headshots at round 7, rifles three, the revolver one head at round 5, bolt guns one head well past that. The Heliograph is a unique gun now: a head in one through round 9, and it goes where it is pointed. A teammate's Grave Dowser counts on the host (24 kills with it in a two-player test).
+- Grenades leave crawlers (report 220): from round 6 or so most of the dead they reach lose their legs rather than die.
+- A door your friend opened is open for you too (report 221): rooms open for everybody at once.
+- Each step of Vrana's secret shows itself in the world (reports 223 and 225): you can watch everything come together.
+- No rain under water (report 224).
+- A forged wall gun still takes ammunition off its wall (report 227), at twice the price for the first pack and more for each after, up to a cap.
+- Downed, you always pull a pistol (report 228): the best one you carry, or the issued one, lent until you are up; the knife works lying down too.
+- Watching a teammate is smooth at any frame rate (report 229).
+- Challenges are gone (report 230); each gun's camo goals stay, paid once. The letters, recordings and collectables are gone for now too, as you asked; the journal went with them.
+- When you come back you stand beside your teammates, not in the start room (report 231).
+- The Grave Dowser is remade (report 232): a new model, and it fires fast bolts of grave-water that lean onto the nearest of the dead and burst; it kills with one through round 10 and its burst through round 5, and a forged one splits.
+- Tough Hide is what it says (report 234): the common dead put you down in two hits at every round, in five with Tough Hide, six with it deepened.
+- Vrana, from your reports 183 to 213: fittings that end in nothing are gone or finished (the ticket window's board, a stove's flue, a cable from the floor); no fake windows anywhere, every window a real pane with the room or the street behind it; nothing stands in or in front of a doorway (a plan rule); ways the dead come in that you cannot use are broken walls with rubble and wire, never planked doorways that read as something to buy; curtains are real cloth; the random ladders are gone; workbenches stand against walls and the middles of the works get lathes, drills, presses, material racks, pallets and a fork truck; the crane's parts rest on its frame; the engine shed has engine-sized doors and nothing lies on the rails; the funicular is a real car on a rail incline with its stations, rails and gates; the signal box can be entered and its sign is on show; the chapel tower no longer has a door that opens onto a wall (a blind arch now, and the church is entered from its own door); the open yards are broken up with sheds, walls and stacks against kiting, and the ground you see over the walls is houses, sheds and spruce woods under hills with a real outline.
+- The requisition post shows its gun coming down a clear pipe, with a reel of gun-type pictures spinning like a slot machine (report 191).
+- Every gun throws its cases, and belts feed (report 196); the muzzle flash stays on the muzzle when you swing (report 197); the Braddock's carry handle is off the sights (report 199).
+- Sprinting no longer stutters on and off when you run out of breath (report 194): it eases out once and starts again on a fresh press.
+- Windows are mended from anywhere within reach, facing any way (report 184).
+
 ## 1.3.3 (6 December 2026) More rooms, real guns, and hands that hold them
 
 - Vrana has more rooms and smaller ones, as you asked ("15 rooms or so"): 35 under a roof now. The halt alone has the booking hall, the booking clerk's office behind the ticket window, the parcels office, the lamp room, the signal box over the end of the line, the goods shed with the goods agent's office, and the funicular's booking hall and car hall.
