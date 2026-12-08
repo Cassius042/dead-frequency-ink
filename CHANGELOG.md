@@ -2,6 +2,34 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.7 (8 December 2026) Fathom, rebuilt
+
+- Fathom's rooms are now a steel pressure hull: plating in two coats up to a raised strake, deep frames with knees under the deckhead,
+  the sea main, fire main and air line in their colours with valve wheels, cable trays, and round ports with their deadlights where
+  the sea is behind the wall.
+- Every room has its own furniture against its bulkheads, and nothing from the other maps: diving dress lockers, the helmet shelf and
+  the air compressor in the dive room, mess tables, the galley range, tiers of bunks, the decompression chamber, hydrophone and radio
+  consoles, the chart table, pump manifolds, battery cells and the torpedo rack.
+- The seabed is laid out in groups: reef outcrops with their coral and kelp, the freighter's debris round her wreck, the Merrow's stores
+  by her berth, and a line of mines along the trench.
+- Fathom's doors are watertight doors: one heavy leaf with its dogs, handwheel and port, swung back on its hinges when you buy it.
+- The dead get in differently down here. There are no boarded windows: they tear the steel plates off hull breaches, and you bolt
+  them back on. They throw the bilge hatches open in the deck and climb up out of the bilge, and they come up out of the moon pool.
+- New traps, built for Fathom, each with a switch panel at both ends or on both sides, out of its reach: ballast bars that drop from
+  the deckhead across a stretch of the east ring, a flood door that slams the mess doorway shut and holds it, and a harpoon gun on a
+  bracket high in the moon pool hall that tracks and shoots the dead.
+- The crew have their own lines on Fathom for the hatches, the panels, the battery and the start.
+- Fixed on every map: a trap's two switches were being built as two more copies of the trap, so each trap stood as three boxes in a
+  row on its wall and could not be sprung from its switches. They are switches again, cabled to their trap.
+
+- Sprint never runs out: hold it and you run until you let go. Deep Breath now makes your sprint faster (8 %, 15 % deep) instead
+  of longer.
+- Sprinting no longer shakes the view or cuts the sound in and out: the view is drawn smoothly at any frame rate, and the run no
+  longer stops and starts again under the footfalls.
+- Co-op: a teammate's bullets no longer stop hitting after they buy or swap a gun.
+- The dead no longer step out of a wall beside a window or walk through walls on their way to it.
+- Grenades: you start a game with two and get one more each round, up to four. They were topped up to four every round.
+
 ## 1.3.6 (8 December 2026) Fathom
 
 - A new map: Fathom, the Meridian Bureau's listening station on the seabed. You start in the dive room. A ring corridor runs round the
