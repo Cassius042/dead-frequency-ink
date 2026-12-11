@@ -2,6 +2,32 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.15 (11 December 2026) Haldane's
+
+- New map: Haldane's, the city's great department store on a winter night, snow coming down in the street outside. Start in the
+  front hall and work round the well under the glass dome: the perfumery, gloves and hats and the lift hall on the ground floor,
+  tailoring, shoes, furs, fashions and clocks on the first gallery, music, toys, sporting goods, the tea room and furniture on the
+  second, up the wooden escalators. The stockrooms and the delivery bay are behind, the tea garden is on the roof, and the boiler room
+  is under it all. The great clock hangs in the well on its chains.
+- With the power on, the lift runs from the lift hall up to the counting house, and the cash railway carries you across the well.
+- The store's dead are its shop girls, its shopwalkers and its customers. Every fifth round the Mannequins come: they cannot move
+  while anyone is looking at them, and the moment nobody is, they come on faster than the rest.
+- The boss is the Floorwalker. He measures whoever keeps away with his linen tape, which lashes out down a line in front of him, and
+  he steps down through the floor and comes up where he likes, behind you if he can. He can only be hurt while he is up, and he is
+  open for a moment when he comes up.
+- The Cashier: the cash railway's despatch gun. Hold to wind its spring, and its brass cash cup flies down the line through the dead
+  on its wire and runs home through them again. The Graveforge gives it three forms of its own: Brass Cup, Express Carrier and Cash
+  Down. And the Carpet Beater on the wall: light and wide, and it throws back what it hits.
+- Three traps of the store's own: the iron fire shutter across the arch into the well, the perfumery's chandeliers let down on their
+  winches, and the steam main's blow-down valve in the stockroom.
+- The Graveforge sleeps in the great clock's works until the clock is wound again.
+- The store has its own sounds: the clock striking, the dome's glass in the frost, the radiators, the snow in the street; its own boss
+  music, and the crew's voices for it.
+- Fixed: the Ninth Coach's Stoker was not treated as a boss (no entrance, no boss reward); he is now.
+- Fixed: the arrival banner showed the Albatross and the Ninth Coach without their "The"; every map now has its proper name there.
+- Fixed: the chains of the drop traps (the Albatross's cargo nets, Fathom's ballast, Perihelion's trim weights) only reached halfway
+  down to their loads; they now hang the whole way.
+
 ## 1.3.14 (11 December 2026) The Ninth Coach
 
 - New map: the Ninth Coach, the Bureau's night train, running through the dark and never stopping for long. Start in the first-class
