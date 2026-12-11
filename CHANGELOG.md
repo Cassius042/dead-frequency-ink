@@ -2,6 +2,30 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.14 (11 December 2026) The Ninth Coach
+
+- New map: the Ninth Coach, the Bureau's night train, running through the dark and never stopping for long. Start in the first-class
+  car and work back through the sleeping car and the observation saloon to its balcony, and forward through the dining car and its
+  kitchen, over the flatcar with its gun, through the mail car and the guard's van to the tender and the footplate. The roof walk runs
+  over the cars, up ladders and the lamp man's hoist. The country goes by outside, forest and fields and cuttings, and now and then
+  she runs through a tunnel and the dark closes in.
+- From the third round, every other round, she calls at a halt between rounds: the forest halt, the viaduct over the gorge, the
+  cutting at a tunnel's mouth, the market town. The carriage doors on that side open and the platform and its buildings are yours to
+  search, until the whistle goes and she pulls out. Whoever is still on the platform is pulled back aboard.
+- The train's dead are her platelayers, her guards and her passengers. Every fifth round the Signalmen come with their hand lamps
+  lit: a red lamp held on you stops you where you stand for a moment, and a green one sends the dead round it on faster.
+- The boss is the Stoker, her fireman, grown huge at his own fire. He swings his shovel, slings burning coal from his scuttle that
+  burns where it lands, and after every throw the firebox door in his chest hangs open: that is where he can be hurt.
+- The Signal Lamp: hold to turn its lens white, then red, then green, and let go to flash it. White burns the dead in the beam, red
+  holds them where they stand, green hurries your crew. The Graveforge gives it three forms of its own: Hooded Lamp, Bull's-eye Lamp
+  and Starter's Lamp. And the Coal Shovel on the wall: wide and heavy, and what it hits burns.
+- Three traps of the train's own: the flatcar's crank-fed gun, the firebox blowback across the tender, and the dining car's steam
+  heating.
+- The Graveforge rides in the ninth coach and wakes when the points are set at the right halts.
+- The train has her own sounds: the wheels over the rail joints, the brakes and the buffers, the whistle, the chuff as she gets away;
+  her own boss music, and the crew's voices for her.
+- Map traps now sound and show as what they are (a vent that throws fire roars and burns, rather than puffing dust).
+
 ## 1.3.13 (11 December 2026) The Albatross
 
 - New map: the Albatross, the Bureau's airship in a night storm. Start in the passengers' lounge and work through the dining saloon,
