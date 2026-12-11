@@ -2,6 +2,34 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.17 (11 December 2026) Halite
+
+- New map: Halite, an old salt mine under a mountain town on a winter night. Three hundred years of miners carved their chapel out of
+  the salt as they went, saints, chandeliers and all; the Bureau took the mine over and hid its stores and records on the deepest
+  level, across the brine lake. Start in the lamp room and work out through the pithead (the mine office, the winding house, the
+  changing house, the salt store, the yard in the snow), then down the stairs cut in the salt: the workings (the cutting face, the
+  stables, the timbered gallery, the powder store), the chapel level (the salt cathedral, the great hall with its bandstand, the
+  saints' gallery, the lamp chapel, the sacristy, the pump chamber), and at the bottom the brine landing, the old workings, the salt
+  drift, the deep pumps, the far shore and the Bureau's vault.
+- With the power on, the cage runs down the shaft from the winding house to the bottom, and the ferry crosses the brine on its rope;
+  the gates at each berth open only while it lies there.
+- The mine's dead are its hewers in their leather caps and lamps, the Bureau's clerks and the packers. Every fifth round the Knockers
+  come: you hear them knocking in the walls before they break through, and then they come out of the salt on their hands and feet, fast.
+- The boss is the Pillar, a figure of rock salt in the shape of a man. It swings a salt maul on a rope and flings salt and brine that
+  cut and slow you. At each third of its strength it falls to pieces, and the pieces crawl back to it: every one that gets back gives
+  it back some of its strength. Cut them down. When it stands up again it is soft for a moment.
+- The Rock Salt Censer on the wall: wind it up and let fly, and it lays a line of salt across the floor where you aim. The dead on it
+  are held fast and crust over until they crumble; a boss only takes the sting of it. The Graveforge gives it three forms of its own:
+  Rock Salt, Salt of the Earth and Pillar Salt (longer, wider lines that lie longer). And the Hewer's Pick on the wall: one heavy blow,
+  and it splits a piece of the Pillar at a stroke.
+- Three traps of the mine's own: the firedamp let out of its pipe and lit across the far shore, the salt blocks slung under the timbered
+  gallery's roof let fall when their props are knocked out, and the brine pumps' sluice opened across the brine landing.
+- The Graveforge is sealed in the salt of the cathedral's altar. Open the fresh-water valve on the old spring main on each of the three
+  levels above the deep one, and the spring will wash the salt away.
+- The mine has its own sounds: the wind over the pithead, the timber creaking and the salt ticking below, the brine lapping; its own
+  boss music, and the crew's voices for it.
+- The Ice-cased of Corrie Seven now have their voice (it was made, but never heard).
+
 ## 1.3.16 (11 December 2026) Corrie Seven
 
 - New map: Corrie Seven, a drilling camp on a glacier in the polar night, the blizzard coming over the huts. A mining crew and the
