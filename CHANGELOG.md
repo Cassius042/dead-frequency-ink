@@ -2,6 +2,24 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.13 (11 December 2026) The Albatross
+
+- New map: the Albatross, the Bureau's airship in a night storm. Start in the passengers' lounge and work through the dining saloon,
+  the galley, the cabins, the writing and smoking rooms and the chart room on the passenger deck, the control car slung under the bow,
+  the keel's bays between the gas cells up the companion stairs, the engine cars out on their struts, and the walkway along the top of
+  the envelope, up the mast lift's shaft. There is no parachute: go over the side and you are back aboard at the start.
+- The ship's dead are her airmen and her passengers. Every fifth round the Stormtouched come, crew struck by the lightning and walking
+  with it: their touch arcs to whoever stands near, and when one dies the charge leaps to the dead round it.
+- The boss is the Rigger, the ship's head rigger. He reels you in on his line, and under cover he climbs into the rigging, follows you
+  overhead and drops on you.
+- The Grapnel Gun, the riggers' line-thrower: hold to wind its spring, and the hook goes through the first of the dead and the next
+  behind it, and the line hauls them in to your feet. The Graveforge gives it three forms of its own: Barbed Line, Kedge and Storm
+  Anchor. And the Rigger's Knife, a hooked blade for rope and doped linen, on the wall.
+- Four traps of the ship's own: the hydrogen vent, the luggage nets over the starboard promenade, the gas-tight door by the crew's
+  mess, and the current let into the port promenade's rail.
+- The Graveforge sleeps in the strongroom, the weight that makes her list, until the ballast is trimmed and she flies level.
+- The ship has her own sounds inside the hull and out on the walkway, her own boss music, and her crew's voices.
+
 ## 1.3.12 (11 December 2026) Perihelion
 
 - New map: Perihelion, the Bureau's wheel station in orbit. A ring of corridors round four glasshouses (palms, cactus, a lily pond,
