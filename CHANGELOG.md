@@ -2,6 +2,50 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.11 (11 December 2026) Special rounds that stand out, a flooding Fathom, and the Spring Blade and crossbow reworked
+
+- A special round is now that group alone, with no ordinary dead mixed in (report 319). It opens with a stamped red banner and a
+  red ink ring round the round count, the music builds, and you hear each one where it comes in.
+- The Alarm Clock lands on its feet and ticks, its hands turning and its key winding, its face glowing in radium paint (report
+  320). When it rings, the hammer blurs between the bells, the clock rattles and walks, and inked rings of sound run out from it
+  across the floor.
+- The Heliograph Rifle has a proper sight and is dead accurate (report 321): a brass daylight sight with a sunshade and a lit
+  reticle, right on your line of sight. Aimed, every shot goes where the reticle is, and its beam is wider than a bullet, so it's
+  easy to hit with.
+- Fewer wall cases, and spread out (report 322). Any two are at least 20 m apart on foot, each gun and each grenade hangs on one
+  wall at most, and some guns, the mines and the Alarm Clock come only from the weapon tube.
+- The parts the Graveforge adds to a gun sit where they belong (report 323). The Grave Dowser's grave-water is a reservoir slung
+  under the chamber in a rod cage, piped forward, with a sight glass and a lit drip as it climbs the tiers. The Heliograph's first
+  form rings its own mirror in gilt rays instead of bolting on a second one. Anything a form hangs on the side of a gun sits on a
+  plate screwed to it. The Garrison's magneto sits under the action, and the Sleeve's last form loses its stray blade.
+- On the House stands the weapon tube at every one of its stations while it lasts, and the extra ones go when it ends (report
+  324).
+- Fathom: the diving dress on its stand and the workbench are rebuilt in full detail (reports 325, 331). The dive room's bulkhead
+  sits true in its frame, and opening it spins the handwheels, throws the dogs off and swings the door back with a breath of air
+  (report 326).
+- Fathom's sea looks like deep water, and its portholes are real glass (report 327). The barriers are glass panes (report 328):
+  break one and the sea comes in, a jet of water with mist and splashes, and a pool spreading over the floor that the pumps drain
+  away.
+- Thorns is gone from the perks (report 329).
+- Every hatch the dead climb out of has a well under it (report 330).
+- Every start room has a board showing where the weapon tube stands, and more boards hang where you pass, on Fathom and Vrana
+  (report 332).
+- The dead come in from all round you, not one after another out of the same hatch (report 333). The drowned also rise out of the
+  floor, and one climbing out of a hatch brings the sea up with it.
+- The Fedorin loses the tube on the end of its barrel and gets a slotted wooden handguard (report 334).
+- The Spring Blade is held like a blade now, its point up and in where you can see it, with your own knife or the Kukri in your
+  other hand (report 335). Melee strikes with that knife, further and quicker than without the Spring Blade, and the knife you
+  carry decides the damage.
+- The Spring Blade's blade and the crossbow's bolt fly now, slower and dropping as they go, so a far shot takes aiming over
+  (report 336). The Spring Blade fires slower too. Upgraded, the crossbow's bolts burst where they strike, wider at each tier, and
+  the Spring Blade's blades raise a downed teammate they pass. The Graveforge says so when you upgrade them.
+- Special guns are rarer from the weapon tube, and every gun is in it (report 337). Ordinary guns come up most, the machine guns
+  less, the mines and the Alarm Clock less again, and the Spring Blade, the one-of-a-kind guns and the wonder weapons least.
+- The Braddock's belt no longer passes through the gun (report 338). It feeds in through a port in the side and its end lies on a
+  feed tray under the cover, and the reload shows the whole job: the cover up, the old belt out, the new one laid across the tray
+  and the cover shut.
+- Lamps that give no light now look switched off, and the ones meant to be lit throw real light (report 339).
+
 ## 1.3.10 (10 December 2026) Co-op: everyone sees everyone move, and no two players share a character
 
 - In a squad of three or four, the players who joined now see each other move, shoot and chat (report 318). Before, only the
