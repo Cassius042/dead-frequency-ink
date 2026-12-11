@@ -2,6 +2,16 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.10 (10 December 2026) Co-op: everyone sees everyone move, and no two players share a character
+
+- In a squad of three or four, the players who joined now see each other move, shoot and chat (report 318). Before, only the
+  host saw everyone: on Steam a joiner is connected to the host and to no one else, so whatever one joiner sent straight to
+  another was lost, and they saw each other standing still. Everything a joiner sends now goes to the host, which passes it on.
+- No two players in a squad can be the same character (report 317). You keep the one you chose while nobody else has it. If you
+  join with one that's already taken, you're given the first free one, with a note saying so, and your choice stays saved for
+  next time. On the character page, the ones your squad has are marked with who plays them and can't be taken. Each player's
+  outfit follows the character they end up playing.
+
 ## 1.3.9 (10 December 2026) Fixes from your armory and Vrana reports
 
 - No gun carries a sling any more, in any of its forms, in the armory or in your hands (reports 307, 308, 309). The straps that ran
