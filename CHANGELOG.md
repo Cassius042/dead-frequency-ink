@@ -2,6 +2,44 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.9 (10 December 2026) Fixes from your armory and Vrana reports
+
+- No gun carries a sling any more, in any of its forms, in the armory or in your hands (reports 307, 308, 309). The straps that ran
+  through the BW-9's magazine, the Volkov's drum and the Hagen's magazine are gone with the rest.
+- The Jammer is rebuilt as one piece (report 306). An oak case with brass bands and a bakelite panel of dials, a meter, a switch and
+  a lamp; the transmitting valve standing in its cage; the tank coil, the condenser and the key; and a loop aerial on a braced mast
+  at the front. Every lead runs from one terminal to another, and nothing floats.
+- The Ringer is rebuilt to match its name (report 310): an oak telephone box with twin brass gongs and their clapper, the
+  electromagnet coils, the magneto and its crank, which spins as the Ringer charges, and a copper horn on a bolted flange. The
+  handset hangs under the horn as the foregrip.
+- The Entrenching Spade has a real spade's blade, broad and olive-painted with a rolled tread and a serrated edge (report 311). The
+  Spring Blade and the Etheric Projector have more detail now that they show in the armory.
+- The Jammer, the Ringer, the Bell Gun and the Etheric Projector have real sights now. Aiming down them looks through a brass peep
+  ring at a bead, clear over the valve, the gongs, the bell or the lens, which used to sit in the middle of your view.
+- Loose and floating pieces fixed across the guns and their upgraded forms: bolt handles, triggers and trigger guards that hung in the
+  air, grips, crown pieces, wraps and lens rings.
+- The armory lists every weapon now (report 310). The Spring Blade and the Etheric Projector are under Special, and the four
+  one-of-a-kind guns (the Heliograph Rifle, the Grave Dowser, the Choirmaster and the Poacher's Crossbow) under One of a Kind.
+- The Entrenching Spade lies on its side in the armory and on the loadout page, blade toward you, so it reads as a spade (report 311).
+- Controllers get a little aim assist (report 314). The stick slows over one of the dead, your view drifts along with one you are
+  tracking while you move, and raising the sights turns you part of the way onto one near the crosshair. It only works in clear
+  sight and close to the crosshair, never through walls, and never for the mouse. You can turn it off in Settings, Controls.
+- No more glow round the linemen or any other special dead (report 315). Each is told apart by what it carries instead. A lineman
+  wears a brass headlamp that blinks on its own beat and throws a little light, with a coil of copper wire on his hip, glazed
+  insulators on his chest strap and a battery box on his back. The drowned wear corroded brass diving helmets with the faceplate
+  gone, a brass collar, lead weights on the belt and a trailing air hose.
+- The ticket windows in Vrana's booking hall have real glass now (report 312): clear, filling each arched light to its frame, with
+  the clerk's office behind the grille. The same dark, solid panes are gone from the shelter windows, the lorry cab and the
+  cabinet doors, and the bar mirror is real glass over a dark backing.
+- Nothing stands inside a weapon cage or in front of one any more (report 313). On Vrana the road's bicycle had a cage hung over
+  it, and two more cages sat on the buffers at the end of the line and on a switch cabinet in the gallery. All three cages moved
+  to clear wall, and the map builder now refuses any prop inside a cage or in the space where you stand to buy.
+- Rounds follow the classic rhythm again (report 316). Ordinary rounds send only walkers and runners. A map's special group comes
+  every 5th round and only then: Vrana's linemen on rounds 5, 10, 15 and so on, Fathom's drowned the same. Before, linemen took
+  over every round from round 5 on, because the ordinary rounds wrongly let them in.
+- Each map's boss is its own, and it never comes on a special round: Vrana's between rounds 12 and 15, then every 12 to 15 rounds;
+  Fathom's between 10 and 13, then every 10 to 13.
+
 ## 1.3.8 (10 December 2026) The Graveforge remade, every gun's three forms
 
 - The Graveforge is remade from your concept: a black-iron bench machine on brass feet with oxblood panels, two red-and-cream cradles
