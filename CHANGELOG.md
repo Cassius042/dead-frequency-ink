@@ -2,6 +2,30 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.16 (11 December 2026) Corrie Seven
+
+- New map: Corrie Seven, a drilling camp on a glacier in the polar night, the blizzard coming over the huts. A mining crew and the
+  Bureau bored down through the ice after something an old survey said was frozen there, and found bones: a great beast's skeleton,
+  older than anything, and the bones of others round it. Start in the mess hut and work through the camp (the bunkhouse, the radio hut,
+  the core shed, the engine house, the fuel store, the tractor shed, the survey office, the bore house), then down through the ice: the
+  ice tunnels, the blue cavern, the bone gallery and the plaster store; the dig face, the drill chamber, the pump room and the winch
+  room; the ice cathedral, the bone pit and the frozen lake chamber at the bottom.
+- With the power on, the bore lift runs from the bore house all the way down to the lake chamber.
+- The camp's dead are its drillers, the surveyors in their fur parkas and the preparators in their aprons. Every fifth round the
+  Ice-cased come: the dead armoured in ice, which shrugs off most of what hits it until it cracks. Fire, a trap or a heavy blow
+  cracks it at once; enough shots do it too. Cracked, they come on faster.
+- The boss is the Old Tyrant, the great beast's skeleton stood up out of the ice. It bites at what stands in front of it and sweeps
+  its tail round at whoever gets behind it, and its roar brings the icicles down from the roof round you. After a roar its ice heart
+  shows through its ribs for a moment: that is where it is weak.
+- The Rime Bellows on the wall: its cold breath slows the dead and freezes them solid where they stand; a frozen one shatters when
+  it dies. The Graveforge gives it three forms of its own: Rime, Hoarfrost and Deep Frost (the forged ones freeze the dead beside a
+  shattered one). And the Ice Saw on the wall: long and heavy, and its teeth crack the Ice-cased's ice at a stroke.
+- Three traps of the camp's own: the great icicles over the ice tunnels shaken down on their lines, the drill engine's exhaust turned
+  along the dig face, and the hot-water drill's lances opened across the winch room.
+- The Graveforge is sealed in a block of ice in the drill chamber. Get the drill engine running again and turn its heat onto the ice.
+- The camp has its own sounds: the wind over the huts, the ice creaking and dripping below, the drill engine; its own boss music, and
+  the crew's voices for it.
+
 ## 1.3.15 (11 December 2026) Haldane's
 
 - New map: Haldane's, the city's great department store on a winter night, snow coming down in the street outside. Start in the
