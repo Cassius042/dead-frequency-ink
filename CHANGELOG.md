@@ -2,6 +2,24 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.12 (11 December 2026) Perihelion
+
+- New map: Perihelion, the Bureau's wheel station in orbit. A ring of corridors round four glasshouses (palms, cactus, a lily pond,
+  moss and ice), the station's rooms between them, and the hub up its spokes and its lift, where you weigh next to nothing. Outside
+  is the hull walk, open to space: put on a pressure suit before you go out, and come back in before its air runs out.
+- The glasshouses are full: raised beds, trees in planted boxes, pots, hanging baskets, climbers on trellises between the windows,
+  benches and barrows, each house growing its own kind.
+- The station's dead are its crew. Every fifth round the Bloomed come, crew overgrown by the comet's glowing growth, who burst into
+  a cloud of spores when they die.
+- The boss is the Spaceman, the station's first spacewalker in his riveted suit. He swings at you up close, and his tether reels in
+  whoever keeps their distance.
+- The Rivet Gun, the station's pneumatic riveter: a hot rivet goes through two of the dead, and one that hits a broken pane seats a
+  patch in it. The Graveforge gives it three forms of its own: Hot Rivet, Seam Closer and Hull Plate.
+- Three traps of the station's own: the trim weights in the rim's deckhead, the pressure bulkhead in the mess, and the palm house's
+  burning glass.
+- The Graveforge sleeps in the hub until the power is on and the glasshouses turn their mirrors to the sun.
+- The station has its own sounds inside and out on the hull, its own boss music, and its crew's voices.
+
 ## 1.3.11 (11 December 2026) Special rounds that stand out, a flooding Fathom, and the Spring Blade and crossbow reworked
 
 - A special round is now that group alone, with no ordinary dead mixed in (report 319). It opens with a stamped red banner and a
