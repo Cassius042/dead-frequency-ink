@@ -2,6 +2,126 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.8 (10 December 2026) The Graveforge remade, every gun's three forms
+
+- The Graveforge is remade from your concept: a black-iron bench machine on brass feet with oxblood panels, two red-and-cream cradles
+  on its deck, a great brass ring split at the crown with 22 lamp bulbs round it and a ribbon of light across it, two gimbal rings
+  round a lit heart, valve tubes, a heat gauge, a pulse plate, five brass discs under an iron hood, a signal post with its semaphore
+  arm and three lamps, and the tall red lever. A railway blind on a drum says what it is doing (THE GRAVEFORGE, I REFORGED, II
+  INFUSED, III ASCENDED, FORBIDDEN, A NEW TEMPER). No tickets.
+- Asleep, it stands under a strapped canvas shroud with violet light leaking under the hem. When it wakes, the straps part, the
+  shroud burns off from the hem up, and the machine comes up lamp by lamp until its bulbs chase round the ring.
+- Forging is animated from start to finish (reports 289, 290). Your gun flies out of your hands onto the cradles and the cheeks close
+  on it. The lever throws, the blind rolls, the ring shuts with a clang, and the gimbals spin. Threads of the tier's fire wind round
+  the gun and a burning front leaves its new form behind it. Then the ring parts, the gun comes down and the bell strikes three.
+  Take it back from the cradles, or the forge hands it over after 20 seconds.
+- Every gun has three forms of its own, Reforged, Infused and Ascended, built onto the gun rather than painted on (reports 292, 294):
+  96 new models, each with its own name ("Reforged · Live Wire"). They have parts that move: drums spin, wheels turn, barrels kick.
+  Steam and arcs come off them, and their veins glow in the tier's colour.
+- A forged gun's rounds are its own: arc lightning, embers, frost, ink, paper, wisps, an echo, twin rounds, a hush, sparks, a splash,
+  static, grave earth, witch-water or blood, in the tier's colour.
+- The forge's prompt says plainly what you get (report 298): the gun's new name and the ability it wakes, and at Ascended its ability
+  and its temper. The 2,500 re-roll names the temper you have.
+- The forged gun's sound is softer and easier to listen to (report 291), and softer still on a gun that fires on its own.
+- You can see the Infused Carrow's ghost gun now (report 296): a pale copy of the pistol beside you that fires with you and fades.
+  The forged Brandt's spectral soldier stays where he was called and fights from there instead of following you (report 297).
+- Perks are stamps now, not drinks (report 295). Each perk station is a stamp desk: your gun drops away, your character holds up
+  their papers and the stamp comes down on them.
+- Reflector sights (report 255): a period red-dot gunsight for the long guns, and a cut-down one low on a pistol's slide with the
+  iron sights still showing under it. The aperture sight no longer fits hand guns.
+- The Hagen 42 is rebuilt (report 245). The belt goes in through a port into a feed tray under the cover, and the box hangs on a
+  bracket. No round passes through the case and nothing floats when you reload. The Hagen rifle's front end and sights are rebuilt
+  too (report 261).
+- The Spring Blade is held point first in the fist (report 278).
+- The Grave Dowser's burst is bigger, and its ring lies on the floor only where there is floor (report 301).
+- The dead spawn better (reports 256, 258, 262, 268, 282). No more teleporting next to you: one that makes no progress is moved
+  somewhere nobody can see and digs up again. Spawns are shared out evenly between players and between every way into a room, and
+  back windows get their turn. The last of each round always runs (report 284).
+- Inside the map the dead dig up out of the ground. Only on the outside do they come in at windows, and no window opens into
+  another room (report 280).
+- Crawlers stay down (report 302): they dig out of the ground lying down, flinch and tear at windows on the floor, and never stand.
+- No more unkillable or out-of-step dead in co-op (reports 303, 304, 305): the host checks every one of the dead once a second, and a
+  teammate's game drops any the host has stopped sending.
+- Vrana's group is the Linemen now, not the Drowned (report 266).
+- Five drops: Resupply, Last Post, Short Shrift, Double Pay and On the House (reports 259, 277). On the House makes traps, the tube
+  and ammunition free (report 288). Blackout, Revive All, Bounty Round and Untouchable are gone. Pay Day and Heal Up come only as
+  rewards.
+- Darkness before the power is on is how every map starts (report 270): the rooms are about half as bright until the power is on.
+  The Blackout telegram is gone.
+- A boss's hits pay like any of the dead's (report 293). When it goes down, everyone is paid 2,000 and gets a free etching
+  (report 300), under one banner.
+- Every board you mend pays, all round (report 286).
+- Bolts and blades you fire lie for ten minutes with a mark over them: press E to pick one up, and a Resupply gathers them all in
+  (report 281).
+- A trap's victims pay whoever sprang it (report 288).
+- The menus (reports 248 to 254): long notes in the option rows no longer overlap. Rank no longer locks a gun's customization. The
+  deeper perks page and Sharp Blade are gone. Progress is folded into Character: your rank, your next three unlocks, your kills and
+  each map's Easter egg. Loadouts are sidearms only, and the Kukri is a wall buy. Picking a gun no longer scrolls the list.
+- Reports (reports 260, 263, 264): when you write one, the others see that you are writing and the words as you type them. Only you
+  can send them.
+- Teammates' names show through walls properly (report 267). The crew list shows each teammate's scrip, not their health
+  (report 272).
+- Vrana: every area has something to buy (reports 243, 244): a wall gun, or grenades, Molotovs, mines or alarm clocks hung on the
+  wall where they belong (lamp oil in the lamp room and the inn, mines in the yards). Where a yard has no wall to hang them on, a
+  weapons board stands in the open. Fathom too.
+- Vrana: the power switches are main breakers with a heavy handle (report 265). The gun cabinets carry an "In case of emergency"
+  plate (report 287).
+- Vrana: the dam's crest is caged all the way round like the Dam stair (report 269), and the signal box stair no longer catches
+  your feet at the top (report 279).
+- Vrana: the sluice gear's handwheels turn as the gates rise, and the sluice stays open once opened (report 271). The turbine now
+  starts at the two green governors, 1/2 and 2/2 (reports 273, 274): open both and the turbine runs. Their handwheels turn, their
+  flyballs spin up and their speed dials climb. The taps' valve pipes go down into the floor.
+- Vrana: the dead coming down through a hole in a ceiling no longer leave a heap of earth up in the hole or on the roof; the heap is
+  on the floor where they land (reports 275, 276). No heap of earth is ever left in the air.
+- Vrana: the trap switches have their cables to the trap again (report 283; the same on Fathom's panels).
+- Vrana: the gramophone, the music box and the radio of the song are on proper bracketed wall shelves with the wall kept clear for
+  them; the gramophone hung half inside a filing cabinet (report 285). The same on Fathom.
+- Vrana: the tarpaulins over the yard stacks hang down their sides, held by weights on ropes standing on the ground; three lumps of
+  concrete hung in the air at their edges (report 299).
+- Vrana: the booking clerk's table is in the corner (reports 237, 257), the hall's power cable comes out of the wall behind the box
+  (report 246), and the hall's three cabinets stand inside the hall.
+- Every door is clear on both sides now, and every map build walks each one to keep it so. On Array a switch rack stood in the
+  Radio door, a range at the Mess porch, a pump at the Boiler door, a catwalk column before the Cell hall door and a tube station by
+  the Cellar hatch; on Exchange a barrel stood before the Rear exit and a crate before the Cellar gate; on Vrana a telegraph pole
+  before the Field gate; on Undertow a hull frame stood up the middle of the hold's breach and torn plates stuck up in the port
+  gangway.
+- Array: no steel column hangs over the cellar stair, no ice stands in the Cave gate, and no icicle stands on its point on the ice
+  cave's stairs.
+- Undertow: the boardwalk gate is as wide as the boardwalk.
+- The dead no longer come up inside a crate stack, a sledge, a handcart or a trap: the spawns are clear when a map is built, and a
+  spawn with no room is moved onto open floor when the map loads.
+- The dead no longer walk through low things such as the Exchange square's plinth or a cot, and never stand half inside something low
+  they could step onto: they step up onto its edge. They stood in a crate sunk in a snow drift in Array's yard, in the sides of
+  Array's ice cave and cellar stairs, and in two low boxes on Undertow's decks.
+- The dead at a window begin on the boards as soon as the crowd there lets them near: two before Array's crew hut window kept
+  shoving each other off the same spot, and neither ever began.
+- The things hung on walls for the secrets hang on the wall behind them, never on the nearest one. Fathom's hull frames frame the
+  shelves instead of passing through them, and a trap's cable no longer runs through anything hung beside it.
+- The dead no longer pile up at a gap they can see you through but cannot pass. Every map is checked for them now. On Exchange the
+  crypt's power switch stood across the foot of the crypt stair, so the dead in the crypt went a hundred metres round to reach the nave
+  above them: it is on the ossuary wall now, facing into its alcove. On Array a slot in the floor at the top of the ice cave's stair cut
+  the cave off from the cliff path, and two drums stood inside the steam plant's east door. On Undertow a heap of rubble and a chair
+  stood inside the bridge's north door.
+- The dead walking up to a window keep to the ground under them: one walked through the gun platform outside Array's battery.
+- At Exchange's operators' windows the dead come along the fire escape's platform instead of appearing in the air outside the glass.
+  On Undertow's bridge deck they come along the deck to the cabins' windows, and along the narrow deck outside the crew mess to its
+  window instead of appearing at it.
+- Nothing floats. On Undertow's beach the puddles lie in the mud's hollows instead of over them. Two logs, a patch of weed and a puddle
+  that lay past the sea wall over nothing are on the mud. The sea walls' rocks reach down into the sea at low tide, and the scrap heap
+  past the south wall rises out of the water. The pumps' handwheels are on their stems and the bridge's two dishes stand on its roof.
+  Fathom's hose reels have their drums between their frames (one flange hung in the air).
+- Array: the Mess kitchen's two counters stand against the wall, clear of the porch door, and are real counters now: drawers and
+  cupboard doors, a sink with a brass swan-neck tap and a chopping board on one, a bread board, a loaf, a jug and a copper pan on the
+  other.
+- Vrana: the board on the canteen wall reads edge to edge: its lines fit inside its frame, and the wall's tile cap stops at its
+  sides instead of standing out across it. The same for anything hung flat on a wall with a rail or a cap, and a rail that only
+  passes over such a thing runs on unbroken: the booking hall's picture rail stopped short either side of the clock under it.
+- Everything hung on a wall hangs on a flat stretch of it with nothing standing out in front, judged against the map as it is drawn
+  and not only against what you can bump into. On Array the song's music box was between a bunk's two mattresses, its gramophone
+  among the coats on their pegs and its radio against the furniture beside it. On Undertow the gramophone was on a pilaster and the
+  radio half over nothing. On Exchange one thing hung half off a round column and another on the side of a cabinet, and on Undertow's
+  quay one hung in the air by the gangway stairs.
+
 ## 1.3.7 (8 December 2026) Fathom, rebuilt
 
 - Fathom's rooms are now a steel pressure hull: plating in two coats up to a raised strake, deep frames with knees under the deckhead,
