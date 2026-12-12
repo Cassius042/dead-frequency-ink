@@ -2,6 +2,18 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.24 (12 December 2026) The Undertow, made again
+
+- The Undertow is made again: a breaker's yard on a tidal estuary, and aground on the mud below it the radio ship it bought to break
+  up.
+- The tide makes the map: low water opens the flats, the hulks and the cuts; at high water the yard is islands joined by its bridges,
+  the brow and whatever you built. Swimmers feel the undertow and the cold.
+- Build with salvage: cut plate, chain and engine parts out of the hulks with the torches, and weld plate walls, gangways across the
+  cuts and a raft to the flats; rig the cranes' drops.
+- New special round on the Undertow, the Wreckers: every fifth round they go straight for what you built and tear it down.
+- The Undertow has its own dead (mudlarks up out of the mud, and the Wreckers), its own sounds (the torch, the welder, gulls, chains,
+  the mud, and a record over the yard's loudspeakers) and new voice lines.
+
 ## 1.3.23 (12 December 2026) Ashfall, made again
 
 - Ashfall is made again from the ground up: the Bureau's research station on the rim of a waking volcano. A ring of concrete buildings
