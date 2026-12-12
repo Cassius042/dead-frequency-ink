@@ -2,6 +2,34 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.22 (12 December 2026) The Ninth Coach, Halite and Corrie Seven, made again
+
+- The Ninth Coach is made again from nothing: the night express, fifteen carriages one wide from a black coach at her tail to the
+  engine, runs through the hills while the line, its cuttings, tunnels and viaduct go by.
+- From round 3 she calls at a halt in the round after each round she ran (Wendmoor, Greyfell, Callow Cutting, Market Hesk): its
+  platform, booking office and yard are yours until the guard's whistle.
+- Every gangway door on the Ninth Coach is locked: buy the guard's keys at the halts' booking windows, or force a door at its price.
+- In a tunnel her lamps gutter and the bore strikes down whoever is on the roof; on the viaduct the wind pushes whoever is outside
+  her.
+- Pull the communication cord to stop her hard and throw the dead off her roof and boards. Slip the black coach with the dead in it,
+  set the points at the halts for the next road, and ride the dumb waiter to the roof once the power is on.
+- The Signalmen stop her on the open line where the dead wait, and the Stoker is back.
+- Halite is made again from nothing: below the pithead there is no light but what you carry, and the dead down there are blind and
+  hunt by sound. A shot brings them, a blade doesn't, and running carries further than walking.
+- Seventeen lamp stations below: light one to hold your ground, bring up the lamps of the rooms round it and open the ladder or chute
+  beside it. The cathedral's chandeliers wake the Graveforge.
+- New on Halite: the Banksman's Flare, a red flare that burns where it lands and draws the blind dead to its hiss.
+- Halite's four levels are joined by timber stairs, the cage down the shaft, ladders, ore chutes and the ferry over the brine, with
+  the mine's air-doors and lagging-boarded drift mouths.
+- No radio on Halite: the crew say the Operator's lines, and below the music stops. Halite has a new secret.
+- Corrie Seven is made again from nothing: a glacier camp in the blizzard and the dig under it. Under the snow there are no doors:
+  every way is a wall of ice you melt with a burner, rolled new each match (rotten, sound or hard; some hold a cache or a frozen dead
+  man).
+- Three depths of ice: the firn melts quickest, the blue slower, and the black ice only after the drill has bored through and its
+  exhaust goes down the bore. A bore cage, a rope into the crevasse, and a rope from the moulin to the frozen lake.
+- The survey's charge cracks the lake under the dead and bites the Old Tyrant, which rises out of the ice. Padded hut doors, storm
+  shutters up top, stacked ice blocks over the crevices below, and the camp's last calls on the radio.
+
 ## 1.3.21 (12 December 2026) Kaldvik Array, Haldane's and the Exchange, made again
 
 - Kaldvik Array is made again from nothing: a heavy-water works on a frozen shore and its listening array up on the snow. Warmth is a
