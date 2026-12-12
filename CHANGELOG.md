@@ -2,6 +2,46 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.21 (12 December 2026) Kaldvik Array, Haldane's and the Exchange, made again
+
+- Kaldvik Array is made again from nothing: a heavy-water works on a frozen shore and its listening array up on the snow. Warmth is a
+  second life: keep to the heated rooms, route the steam at the valve room's header, and thaw the frozen doors to get through.
+- On the Array the dead freeze solid in the cold and break at a blow, the frost-dead sleep under the snow until you come near, and
+  whiteouts blow in off the ice from round 3.
+- Crank one of the Array's dishes round to the aurora and its light floods the snow around it.
+- New special round on the Array: the Rimed, armoured in ice that only steam, fire or a warm room takes off.
+- Haldane's is made again from nothing: the city's great department store the night it never closed, three floors round a well under a
+  stained-glass dome, the great clock hung in it, and the roof garden over the snowy street.
+- Haldane's Mannequins move only while nobody looks, and anyone's view counts: each player's own screen decides, the host agrees, and
+  nobody ever sees one move. Far off they freeze in the light; in the dark only when you are close.
+- Haldane's lights fail department by department. Each department's lighting board brings them back, the clock's regulator lights the
+  whole store for a while, and the well never goes dark.
+- The store's keys open it a floor at a time. The escalators run either way at their keys, there is the lift, and the cash carriers
+  cross the well when you call them at their station boxes.
+- Thirty dummies stand on their daises in Haldane's. They turn while nobody looks, and on the Mannequins' night they step down.
+- Wind the great clock in its works to wake Haldane's Graveforge.
+- Saint-Aubrey Exchange is made again from nothing: a hillside village of slate in the rain and its telephone exchange. You start in
+  the switch hall. Below it are the public office, the apparatus and battery rooms, the linemen's room and the cable vault, with a
+  lift between the vault and the hall. Across the lane are the churchyard and its yew, the church with its tower, nave and vestry, and
+  the crypt and ossuary beneath, reached from the vault by the cable tunnel.
+- Nothing is bought open on the Exchange. The trunk board in the switch hall has six sockets and three cords. Patch a socket and its
+  doors swing open and its rooms light up; pull the cord and the doors slam and the rooms go dark. With every cord in use, scrip books
+  a trunk call that holds a line open for a minute. A shut door can be forced by hand for a few seconds.
+- Before each wave the telephones ring in the rooms the dead are coming from. Answer one for a clue, a curse, or only the line
+  breathing.
+- The bell rope in the Exchange's tower draws the dead to the churchyard's yew, and the tram winch on the hill sends the wagon down
+  the stepped lane through them.
+- New special round on the Exchange, the Party Line: the exchange's dead operators make for the board and pull your cords.
+- New boss on the Exchange, the Switchwoman: she patches the board against you, and a ringing blow makes her let go.
+- New weapons on the Exchange: the Ringer, whose ring jumps from one of the dead to the next, and the Clapper, the cracked tenor
+  bell's clapper.
+- No music on the Exchange: only the bells, the rain on the slate and the hiss of the lines.
+- Fathom's rooms are full: the dive room's air panel and helmet stands, the mess's half-eaten meal, the workshop's lathe and torpedo
+  trestle, the torpedo store's racks and runway beam, the sick bay, the wireless and listening rooms, the commander's cabin, the
+  pumps, the hall's decompression chamber, hose reel and keep-clear line, cable trays and ducts under every vault, and a plate over
+  every way out naming where it leads.
+- Where Fathom's dead come up through the deck, the sea's silt, weed and rivets come up with them.
+
 ## 1.3.20 (12 December 2026) Fathom and Perihelion, made again
 
 - Fathom is a new map from the ground up: the Bureau's listening station on the seabed. Its heart is the great hall, thirty metres of
