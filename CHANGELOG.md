@@ -2,6 +2,35 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.19 (11 December 2026) Ashfall
+
+- New map: Ashfall, the Bureau's old research station on the rim of a live volcano at night, with the ash coming down and the caldera
+  glowing below. Start in the gatehouse and work out round the yard on the rim: the motor pool, the workshop, the seismograph hall, the
+  director's office, the mess, the barracks, the stores and the observatory dome, with the rim walk along the crater's edge. Under the
+  yard are the labs cut in the rock (the test range, the labs' hall, the armoury of the lava guns, the burn ward, the coolant hall), and
+  under those the magma works (the cistern, the magma tap, the smelter, the turbine hall, the valve room). Along their north side runs
+  the old lava tube, and its two mouths open onto the caldera's shore by the lava lake.
+- The ash falls all night and thins the far view. The lava lake burns whoever goes in, and throws them back out onto the shore.
+- With the power on, the goods hoist runs from the seismograph hall down its shaft to the magma works.
+- The station's dead are its researchers, its guards and the stokers of the works. Every fifth round the Cinder-dead come up from the
+  works: fast, burning as they come, and they burst in fire when they fall, so do not let one fall at your feet.
+- The boss is the Slagman, a giant of cooling lava out of the lake. His crust turns most of what hits him. Every so often he drives his
+  fists into the ground and the ground burns round whoever he is after, and then his crust stands cracked open over the core.
+- The Magma Projector on the wall: hold the trigger to build the pressure, let go and it throws a glob of molten rock in an arc. It
+  bursts where it lands and the floor there burns a while; the longer you hold, the further it goes and the wider it bursts. The
+  Graveforge gives it three forms of its own: Crust, Pumice and Obsidian. And the Geologist's Hammer on the wall: slow and heavy, and
+  one blow cracks the Slagman's crust open.
+- Three traps: the test range's lava guns on their brackets (they swing to the dead and spit burning rock), the magma tap knocked open
+  across the tap room, and the turbine hall's blow-down valve.
+- The Graveforge is the smelter's old crucible, gone cold under its slag. The station's steam has been shut off for thirty years.
+- The station has its own sounds and its own boss music, and the crew has voices for it.
+- Fixed, the lifts on Halite, Corrie Seven, Haldane's, Perihelion and the Albatross: a lift's cage only ever opened on its north side,
+  and its far landing was walled in where the shaft met the room on that floor. Now each cage opens on the side its landing is on at
+  each end, every landing is open, there is no gap between the car and the shaft to fall down, and each landing has a gate that stays
+  shut while the car is away.
+- Fixed: Corrie Seven's bore lift, Haldane's store lift and the Albatross's mast lift never came when called and could not be ridden.
+  They work now.
+
 ## 1.3.18 (11 December 2026) Saint-Brine Locks
 
 - New map: Saint-Brine Locks, a canal port on the coast going under in a storm surge at night, in the rain. The canal runs across the
