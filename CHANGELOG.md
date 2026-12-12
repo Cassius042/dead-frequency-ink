@@ -2,6 +2,26 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.26 (12 December 2026) Vrana and Flume Camp, made again
+
+- Vrana Longwave is made again from the ground up: the whole valley, the game's biggest map, from the village square up the station
+  steps to the dam and its turbine hall, across the river to the Great Mast, and out to the pasture and the linemen's depot.
+- Carry the high tension across the valley: throw each district's switch tower to bring the line on, and hold it, because linemen
+  climb the towers to cut it. A live district gives you its lightning rod and the ride down the Mast's guy wires; the lift takes you
+  back up.
+- The storm keeps its own time on Vrana: thunder across the valley, lightning down the Mast's guys, and the station's loudspeakers
+  carrying the broadcast.
+- New on Vrana: three traps (the horn gap, the spark gun and the interlock) and the Announcer.
+- Flume Camp is made again from nothing: a logging camp at the foot of a valley of giant firs, where the fog hunts with the dead.
+  Banks roll down the valley, the dead walk out of them, and in a Fog-Walkers round the fog-walkers come out of the fog.
+- Let go the splash dam once a match. The flood sweeps the dead off the valley floor, knocks the crew down and takes the footbridge;
+  the lake drains, and the drowned camp, with the Graveforge, comes out of the water.
+- Ride the flume boat the length of the valley down its trestle, and take the incline's crummy up the bluff on the mill's power.
+- Flume Camp's edges are now cliffs, cribs, logs and rails you can see, in place of the invisible walls. New log cabins, plank doors
+  with wooden latches, windows shuttered with split logs, owls, the mill's saws and the dam's creak.
+- Flume Camp keeps the Fog-Walkers, the Bull of the Woods, the Widowmaker and the Peavey, and has a new secret.
+- New menu pictures of the remade maps: Kaldvik Array, the Exchange, Fathom, the Undertow and Vrana.
+
 ## 1.3.25 (12 December 2026) The Albatross, made again
 
 - The Albatross is made again from nothing: the Meridian Bureau's airship adrift in a night storm over the sea, with her passenger
