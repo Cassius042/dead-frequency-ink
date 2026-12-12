@@ -2,6 +2,21 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.23 (12 December 2026) Ashfall, made again
+
+- Ashfall is made again from the ground up: the Bureau's research station on the rim of a waking volcano. A ring of concrete buildings
+  stands around a yard on the rim; the labs are cut into the crater wall below it, and below them are the magma works, the lava tube
+  and the shores of the lava lake.
+- Everything on Ashfall is open when you arrive, and the mountain takes it back round by round: lava fills the works and the labs, the
+  lake rises over the shores and the galleries, the rim walks and the observatory fall into the crater, and at last ash buries the
+  yard.
+- You choose what it takes. The status line, the control room's eruption board, the siren and the tannoy say where it goes next.
+  Cooling sprays hold a place against the next eruption. Blast shutters stop a place going with the one beside it, but a shutter that
+  is down when the place beside it goes is fused shut for good.
+- At the end you hold the ring of buildings around the buried yard, with everything a long game needs.
+- The seismographs speak instead of the radio: read the great drum in the seismograph hall.
+- The Cinders and the Slagman are back on Ashfall, with the Magma Projector and the Geologist's Hammer.
+
 ## 1.3.22 (12 December 2026) The Ninth Coach, Halite and Corrie Seven, made again
 
 - The Ninth Coach is made again from nothing: the night express, fifteen carriages one wide from a black coach at her tail to the
