@@ -2,6 +2,55 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.20 (12 December 2026) Fathom and Perihelion, made again
+
+- Fathom is a new map from the ground up: the Bureau's listening station on the seabed. Its heart is the great hall, thirty metres of
+  steel under a barrel roof of glass with the sea over it, the moon pool open in its floor and the diving bell hung over the pool. Glass
+  tunnels run out from the hall to the hull modules: the dive room where you start, the mess and the galley, the workshop and the torpedo
+  store, the bunks and the sick bay with its decompression chamber, the pump room and the battery room, the radio room, the listening
+  room and the commander's cabin, two airlocks, and the observation dome over the trench. Outside the airlocks is the seabed: the reef,
+  the wreck, the Merrow's pen and the trench's edge, with the cable car over the wreck.
+- The station floods. It is in sections behind watertight hatches, and when you arrive all of it but the dive room is under water. A
+  hatch you buy pumps the section beyond it dry, and then it opens.
+- The dead break the glass. Leave a window with every pane broken for too long and its section floods: the klaxon, the red lamps, the
+  sea pouring in, and the hatches slamming shut when the water is halfway up. Whoever is still inside is shut in with the sea, on a
+  diving dress's air or holding their breath. Any of its hatches pumps it out again.
+- The dead come in through the ports and the tunnels' glass, up through the bilge hatches in the decks and up out of the moon pool, and
+  out on the seabed they stand up out of the silt.
+- Fathom's dead are the station's own drowned crew: the diver out of his dress with his lifeline cut, the pump-room mechanic in his
+  oil-black boiler suit, the listener with his headphones slipped round his neck; weed, silt and salt on all of them.
+- Shafts of the last daylight come down through the water over the hall, the dome and the seabed, the fish school over the glass, and
+  something very big sometimes passes over the hall's roof.
+- The dome's searchlight sweeps the trench once the power is on: its beam is a pale fan through the water.
+- The diving bell rides. With the power on, use its winch valve at the moon pool's rail and it takes everyone round the pool down
+  through it and out under its gantry on the trench's edge; stand under that one and it brings you back up into the hall.
+- Fathom has its own boss: the Hard-Hat, the station's drowned diving supervisor, still in his dress. He is slow on a dry deck and quick
+  in the water. He swings his shot weight, takes hold of people and drags them under, and knocks in the port nearest you to let the sea
+  in. Shoot his faceplate just after he breaks in, or cut his air line with the Diver's Knife. The Bosun belongs to the Undertow alone
+  again.
+- The Speargun hangs in the west airlock. Pump it up and let go: the spear goes through a line of the dead and pins the last to the wall
+  or the deck. In the water it reaches twice as far, goes through more of them and holds longer. Forged, it is the Toggle Iron, the Bomb
+  Lance and the Loggerhead.
+- The Diver's Knife hangs in the east airlock, in its sheath. It is quicker in the water, and the dead it cuts there flounder. A blow on
+  the Hard-Hat cuts his air line and opens his faceplate.
+- Wall cases show a weapon's own wall model where it has one.
+- Fixed: when the sea shut a section's hatches with some of the dead still inside, they stood at the hatches and the round never
+  ended. They come up again where they can reach you, and none rise in a part of the map that is shut off from you.
+- Perihelion is a new map from the ground up: a station in orbit built as a wheel. A square rim of corridors, each a slow hill, runs
+  between four Victorian glasshouses gone wild. Spokes climb to the hub over the axle, where the Graveforge waits under a glass dome,
+  and outside the airlocks the hull lies open to space.
+- Weight comes from the spin: full on the rim, lighter with every metre up a spoke, almost nothing in the hub. Out on the hull,
+  magnetic boots hold you to the plates.
+- Pull the governor's brake and the wheel stops: for eighteen seconds the whole station is weightless, and you and the dead drift off
+  the deck.
+- The air is kept in sections behind pressure doors. A door you buy hisses the air back before it opens. Without air, take a suit
+  from the racks or choke.
+- Vent a glasshouse and its dead go out with the air.
+- The sun comes round with the wheel every minute, sweeping across the floors. The glasshouses' heliostats burn the dead only while it
+  is up on their side.
+- Fixed: lifts, cages, ferries and other rides could not be called or ridden on any map; their call spots were switched off when a map
+  loaded.
+
 ## 1.3.19 (11 December 2026) Ashfall
 
 - New map: Ashfall, the Bureau's old research station on the rim of a live volcano at night, with the ash coming down and the caldera
