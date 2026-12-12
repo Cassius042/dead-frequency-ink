@@ -2,6 +2,18 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.27 (12 December 2026) Saint-Brine Locks, made again
+
+- Saint-Brine Locks is made again from nothing: a harbour town in a storm at night, where the crew decides which district drowns. The
+  Pans, the basin and the graving dock are drained or flooded with sluices and pumps, and every third round the sea surges into
+  whichever one the lock's gear points at.
+- On Saint-Brine deep water is swum, with diving and breath, and the dead walk the bottom and pull swimmers down.
+- The Graveforge lies on the dry dock's floor: pump the dock dry to wake it. Also new: a swing bridge, the lock's paddles, a chain
+  ferry across the basin, and a storm board that tells where the next surge goes.
+- Saint-Brine has its own water, doors, flood boards and 18 new surfaces. The Lock-Keeper floods the ground round whoever he hunts,
+  and his water stops at walls.
+- With Saint-Brine, all fourteen maps have been made again from nothing.
+
 ## 1.3.26 (12 December 2026) Vrana and Flume Camp, made again
 
 - Vrana Longwave is made again from the ground up: the whole valley, the game's biggest map, from the village square up the station
