@@ -2,6 +2,36 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.18 (11 December 2026) Saint-Brine Locks
+
+- New map: Saint-Brine Locks, a canal port on the coast going under in a storm surge at night, in the rain. The canal runs across the
+  middle of the town with the great sea lock in the middle of it. Start in the Bureau's tide-gauge station on the lock island and work
+  out through the lock-keeper's house, the lock yard and the chandler's; south of the canal the Warehouses (the customs house, the
+  cooperage, the bonded warehouse, the fish market, the boathouse and the harbour light at the end of the quay); over the lock gates and
+  the swing bridge the north quay, the Weavers' Row with its bakery and the weavers' house, the church of Saint Brine, the harbour
+  square and the harbour master's, and the Ropewalk with its rope shed and net loft and the Eel and Anchor. Under the lock-keeper's
+  house an old stair goes down to the old street under the town.
+- The water: every third round the surge comes. The siren goes on the tide station, the canal climbs its walls, and then the sea comes
+  over the quays and fills the streets and the ground floors. Everyone wades in it, you and the dead. It holds till the round is over.
+  There is a sluice in each of the three districts: crank one in a surge and it lets a third of the water out, and all three keep the
+  town dry. The first time each is cranked, it drains its district's flooded chandler's cellar for good.
+- With the power on (in the harbour master's office), the pontoon ferry crosses the canal east of the lock.
+- The town's dead are its bargees, porters and fishwives. Every fifth round the Bargemen come up the canal: big, slow and hard to kill,
+  and whoever they reach they throw back hard.
+- The boss is the Lock-Keeper, the drowned keeper of the sea lock, three metres tall, with his windlass key. He swings it at whoever
+  comes close, and every so often he winds it into the ground and the water comes up round whoever he is after, deep enough to slow
+  you and deep enough to drown in. After a winding his chest stands open.
+- The Punt Gun on the wall: a fowler's gun with two enormous bores, two shots before you break it open, and every shot throws the dead
+  back off their feet. The Graveforge gives it three forms of its own: Swan Shot, Goose Shot and Raft Shot. And the Boathook on the
+  wall: it reaches further than any blade, hooks what it strikes in to your feet, and drags one of the dead stood in deep water under.
+- Three traps of the port's own: the lock's culvert opened across the lock yard, the casks slung in their nets under the rope shed's
+  roof let fall, and the cooper's tar copper on the north quay set burning.
+- The Graveforge is the harbour light's beacon, and it has gone out. There is lamp oil in the chandlers' cellars, once they are drained.
+  Lit, the beacon's light goes round the town again.
+- Moored barges and a fishing smack ride the water, up and down with the surge. The port has its own sounds: the rain on the quays,
+  the canal slapping its walls, the sea on the sea wall, the lock's leaks, the siren; its own boss music, and the crew's voices for it.
+- Fixed: litter on the floor no longer lies half under the furniture that stands against a wall.
+
 ## 1.3.17 (11 December 2026) Halite
 
 - New map: Halite, an old salt mine under a mountain town on a winter night. Three hundred years of miners carved their chapel out of
