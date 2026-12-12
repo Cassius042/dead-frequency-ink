@@ -2,6 +2,17 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.25 (12 December 2026) The Albatross, made again
+
+- The Albatross is made again from nothing: the Meridian Bureau's airship adrift in a night storm over the sea, with her passenger
+  deck, her keel bays, her cars and the walkway along her back.
+- She trims under you: where everyone stands, the rain on her cover, the ballast, the gas and the engines tip and roll her, and the
+  floors, the dead and her loose cargo slide with her.
+- Work her as her crew did: drop ballast, vent gas, start the engines from their cars, ring the telegraphs, and open the cargo hatches
+  under the dead. The riggers' hoist runs up to her back once the power is on.
+- Fall off her back or over the side and you wake aboard, in a berth you have already opened.
+- The Undertow has something more of its own to find.
+
 ## 1.3.24 (12 December 2026) The Undertow, made again
 
 - The Undertow is made again: a breaker's yard on a tidal estuary, and aground on the mud below it the radio ship it bought to break
