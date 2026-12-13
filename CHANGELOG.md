@@ -2,6 +2,11 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.29 (12 December 2026) Runners slowed
+
+- Runners are 10% slower. Their sprint was 5.2 m/s and is now 4.7 m/s, so the fastest of them is always under 90% of your own sprint,
+  even with a machine gun in your hands.
+
 ## 1.3.28 (12 December 2026) Map pictures and headings
 
 - Every map has its own picture in the map list now. Nine were blank: Perihelion, the Albatross, the Ninth Coach, Haldane's, Corrie
