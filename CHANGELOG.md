@@ -2,6 +2,52 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.31 (13 December 2026) Vrana, Flume Camp and Ashfall fixed up from your reports
+
+- Vrana: the menu picture shows the valley (report 341). The chests are gone from the middle of rooms: each room's floor holds what
+  belongs there, a table and its chairs, pews, racks, drums of cable (347, 356, 358). The shelf no longer runs through the post office's
+  board (346), the tube pipes go down into the ground (351), chairs face their tables (352), the signs stand clear (357), the power
+  lines are tied to their insulators (359) and the log sits on its rollers (362).
+- Flume Camp: the street lamps hang from poles with their wires strung (371), the cabin roofs close onto their walls (373), the street
+  is dressed along its walls instead of piled in the middle (374), the wagon's tarp lies on its bed (375), the big tree's saw cut has
+  its springboards, undercut and saw (377), the gatehouse winch has its bearings (378), the gaps are filled by the dam, the bridge and
+  the flume (380, 385, 394), the tower stairs have room to step off at the top (386, 387), the powder house's stones are laid in
+  courses (391), decorations no longer clip (392), nothing stands in the flume head's doorway (393), the creek has a real bank under the
+  footbridge after the flood (397), and the bunk's bag hangs on its peg (403).
+- Ashfall: doors to buy between most rooms, and one clock to a room (406). Nothing stands in front of a door (407), no litter over the
+  stairwells (411), and the hatch levers are on the walls, out of the way (412, 426). The open stair hatches are solid, so the dead come
+  up the stairs instead of through them (417). The trap switch is clear of the cabinet (418), the glowing cube is gone (419), and the
+  ceiling vents are real holes whose grilles swing down when the dead drop through (420). The stairs are open steel with bent, broken
+  rails (423), the barrel organ stands on the floor (424), the guns on the racks are wrecks (414, 415) and the tool racks vary (430).
+- Ashfall, the look: the yard gun is a full gun on its turntable (408), the telescope stands on its mount (409), the spray stations are
+  proper deluge sets with wheel, gauge, hose and spray bar (410), the floor breaches are heaved, broken floor around a glowing split
+  (413), the lava lake has rafts of crust drifting on it and fuller falls, the shores end in basalt columns and a broken edge (427), and
+  the rock under the observatory meets the station in columns of basalt (428).
+- Flume Camp, the rooms: one stove to a room, standing at a wall with its pipe up through the roof, where there had been two or three
+  in the middle of the floor; the cookhouse has its range and the smithy its hearth, each under its own chimney (366, 367, 368, 389).
+  The smithy has one anvil among its benches and tools instead of five (382), the bunks stand in rows along the walls with their
+  bedding on them (384, 402), the weapon tube's pipe in the street no longer ends at a bare wall (370), and the lookout's stool stands
+  on plain wooden legs with clear glass insulators instead of green blobs (388). Far fewer ladders, buckets and coats on the walls,
+  on Vrana too (365).
+- Weapon lights in the armoury (429): the Barrel Lamp (level 4) lights wherever the gun points, the Spot Beam (level 11) puts a red
+  spot and a thin red beam on whatever you aim at and steadies hip fire, and Lamp and Beam (level 20) does both. Your squad sees your
+  lamp too.
+- The Magma Projector is rebuilt (421, 422): a pump gun with a glass tank of glowing rock, a crank, cogs and a pressure gauge. Hold
+  the trigger and your left hand winds the crank; at full pressure it lobs globs of lava that burst where they land and leave
+  burning puddles that hurt the dead who walk through them.
+- The crew talks about each map (349): one of them says something the first time you walk into a map's landmark rooms, every map has
+  its own conversations between rounds, and the others answer when someone thanks them for a revive, calls for help from the floor
+  or gets a run of kills. 280 new lines.
+- Perihelion looks like the space station it is (344): the axle runs on up from the hub through three rings to the docking collar,
+  the dish and the mast, two booms of sun sails cross over it, and under the deck the hull narrows to the axle, its radiators and the
+  reactor's sphere, with running lamps red and green. You see it from the decks and the glasshouses, and the menu picture shows the
+  whole station over the Earth.
+- The Undertow no longer floats in nothing (342): the estuary has its banks, hills behind them, a town with a church spire and lit
+  windows on the far shore, cranes, two old hulls on the mud and a lighthouse at the mouth. Its menu picture is taken again.
+- The squad menu says plainly what to do: the host gets a big Pick the map button, everyone else a big I'm ready button, and the page
+  counts who is ready. The same big Ready button is in the squad strip and on the map page (345).
+- The Rivet Gun's sights stand up on posts, so you aim over the brass dome and the hose instead of into them (396).
+
 ## 1.3.30 (12 December 2026) Fixes from your reports
 
 - The map list is one plain list now, with no headings or kinds (report 340). Picking a map no longer jumps the list back to the top
