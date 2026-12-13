@@ -2,6 +2,15 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.28 (12 December 2026) Map pictures and headings
+
+- Every map has its own picture in the map list now. Nine were blank: Perihelion, the Albatross, the Ninth Coach, Haldane's, Corrie
+  Seven, Halite, Saint-Brine Locks, Ashfall and Flume Camp.
+- The map list is grouped by where each map is set, and each heading shows once: Wilds (Vrana Longwave, Flume Camp, Ashfall, the Ninth
+  Coach), Town (the Exchange, Haldane's), Water (Saint-Brine Locks, the Undertow, Fathom), Winter (Corrie Seven, Kaldvik Array,
+  Halite) and Sky (the Albatross, Perihelion). Before, the Expedition heading came twice, and the Station maps were no smaller than
+  the others any more.
+
 ## 1.3.27 (12 December 2026) Saint-Brine Locks, made again
 
 - Saint-Brine Locks is made again from nothing: a harbour town in a storm at night, where the crew decides which district drowns. The
