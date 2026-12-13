@@ -2,6 +2,34 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.30 (12 December 2026) Fixes from your reports
+
+- The map list is one plain list now, with no headings or kinds (report 340). Picking a map no longer jumps the list back to the top
+  (343).
+- A special round won drops a Free Etching for each of you, a few steps off, to walk over and take. Before, it dropped a Resupply on
+  your own feet and you took it before seeing it (401). A boss drops no Resupply any more either: its free etchings are its reward.
+- The weapon tube gives the poor guns much less often: the pistols, the Stennet, the Kessler and the Harrow come up about half as
+  often as before, the good guns more, and the rare ones stay rare (425).
+- Special guns are never on a wall. Each map's own experimental (the Rivet Gun, the Magma Projector, the Widowmaker, the Jammer and
+  the rest) comes from that map's weapon tube, or to whoever kills that map's boss. The Rivet Gun had been put in one of Flume Camp's
+  cases by mistake (390, 416).
+- A special round's zombies come in from all round you and no longer bunch up at one way in (376, every map).
+- Flume Camp: in a Fog-Walkers round the fog covers the whole camp and they come up all over it; when the round ends the fog thins out
+  and lifts instead of hanging on (398, 404).
+- Doors that swing open stay solid: you and the zombies walk round the open leaf, not through it (372). Buying a door opens every door
+  of the building it leads into, so the gate house and the smithy open on both sides at once (378, 405).
+- Shots at the top of a zombie's head count: the head's hit area reached only to the brow (369).
+- Vrana's covered bridge: its trap was an invisible wall across the bridge. Only the part by the wall is solid now (363).
+- The maps on the walls of the start rooms: no lines between the tube stations, the power switch marked in red, larger names, and
+  while On the House lights every lamp the board says so (364, 395, 360, 361).
+- The forge's prompts are short: Reforge Gun, Infuse Gun, Ascend Gun, Temper Gun Again (381).
+- The forged rifle's lightning stays close along the shot and no longer arcs up over your sights (383).
+- The flume boat's planks keep their grain while it moves; the textures slid over it before (399). A long weapon in a case is drawn to
+  fit inside it (400). Flume Camp's dam trip is used from its handle, not only by standing on it (379).
+- The revive prompt no longer shows twice while you are reviving (348). Perks and other drops only fall where you can walk to them
+  (350).
+- The knife lunges again, but only a short way: when a zombie is just out of reach, the short blades close about a metre (353).
+
 ## 1.3.29 (12 December 2026) Runners slowed
 
 - Runners are 10% slower. Their sprint was 5.2 m/s and is now 4.7 m/s, so the fastest of them is always under 90% of your own sprint,
