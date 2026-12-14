@@ -2,6 +2,23 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.33 (13 December 2026) The weapon tube after it moves
+
+- The weapon tube can be bought again after it has moved away and come back. Its own glass hid it from you once it had moved (487).
+
+## 1.3.32 (13 December 2026) The Graveforge always lit, special-round drops, telegrams, perks and sights
+
+- The Graveforge is lit from the start on every map: nothing has to wake it any more (504). Only the passing outages stay (the Array's
+  whiteout, the Undertow's high tide, Saint-Brine's flooded dock), and it lights again by itself when they pass.
+- A special round won drops one Resupply (the max ammo) a few steps off, never a perk (437).
+- The telegrams are bigger and stand on a corner, turning, with their picture on both faces and a glow of their own colour (480).
+  Last Post is now Wipe Out and Short Shrift is One-Hit Kills, and the crew call them by the new names.
+- The weapon tube gives no grenades any more; the Alarm Clock is the only one it holds. Mines bed in upright on the floor instead of
+  lying on their side or sticking to walls (442).
+- Wildfire, the fire perk, is gone (459). Its benches hold Field Dressing instead: every kill gives you a little health back.
+- The Aperture Sight is gone (432). The two-power and four-power scopes sit over the middle of every gun instead of back at your eye (433).
+- The round tally for rounds 6 to 10 fits its space again instead of running into your scrip (444).
+
 ## 1.3.31 (13 December 2026) Vrana, Flume Camp and Ashfall fixed up from your reports
 
 - Vrana: the menu picture shows the valley (report 341). The chests are gone from the middle of rooms: each room's floor holds what
