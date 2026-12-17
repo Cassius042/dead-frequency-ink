@@ -2,6 +2,46 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.34 (17 December 2026) The Ninth Coach, Flume Camp and Ashfall from your reports, and real fire
+
+- The Ninth Coach: the doors onto the platform open only at a halt, and every halt has its own Graveforge (493). She stands at a halt
+  for a whole round before she pulls out (495), the platform no longer cuts into the train as it slides in (494, 495), and the halt's
+  ground goes with the halt instead of standing still under it (489).
+- The Ninth Coach: one floor and no stairs aboard any more. The roof walk and the well in the guard's van are gone, and the dead no
+  longer get stuck down there where you could not shoot them (496, 500). Every compartment can be walked into (497).
+- The Ninth Coach: the doors between the carriages are pairs with the bellows between them, both faces lined alike (490), and the
+  post van's door is made again (505). The network map hangs under the cornice instead of in the ceiling (491), and the green post
+  lamp is gone from the train (492).
+- The Ninth Coach has its own special round: the Guards, the line's men with their hand lamps. A red lamp held on you stops you for a
+  moment, a green one sends the dead near it on faster (498).
+- The Ninth Coach looks more lived in: proper spruces along the line with boughs and needles instead of stacked cones (488), the
+  observation car's palm with real leaves (499), the engine's running plate with its sandboxes, lubricator and rods (503), and more
+  coal, textures and life through the carriages (502).
+- The dead climb in over a window's sill instead of lunging a long way into the room from it, on every map (501).
+- Flume Camp: the cookhouse's cloth lies over its loaves instead of floating above the table (451), the pictures hang clear of the
+  logs (452), and the store's stove stands under its chimney with the pipe joined up (453). The burner by the mill road is a proper wigwam burner of riveted iron plates with its spark screen (455).
+- Flume Camp: the incline's tracks end at the bluff instead of running through it (456), the beam at the brow rests on its posts
+  (457), and the incline car's berth no longer lets you slip into the wall: if you fall out you are set back on the brow (458). A
+  closed car keeps its riders safe while it runs: the dead cannot reach you through its walls (461).
+- Flume Camp: the flume head's pipe runs where it should (460), the tower's landing floor is solid and clear of the stairs (462), and
+  the stair rails stop you (463).
+- The dead never stand stuck inside a shut door any more: they wait until it opens (454, every map).
+- Ashfall: the guard's booth has room for the guard (464). The station has its own blast doors (465) and more doors to buy, the
+  gatehouse among them (466). The mountain's flank outside has the road, the barrier, the wire and the telegraph line (470).
+- Ashfall: the trucks and the halftrack are made again in full detail (473). The stair hall's hatches are short armoured leaves
+  instead of long gates (474). The gas cabinet has its top (478), the seismograph's wires and glass are fixed (467, 468), lamps hang
+  on their rods (472, 476), the panels and switches stand on a pedestal or on the wall with their conduit (475, 477, 481), the tanks
+  are piped to something (479) and the barrels sit on the winder's bed (482).
+- Ashfall's turbine hall is filled: the turbo-generator on its bed, cable drums, gauge boards, the switchboard, an oil store, fitters'
+  benches, racks of spares, sheer legs and a fire point, and the works rooms have their clutter (484, first part).
+- Perihelion is a whole wheel station now, not a square deck alone in space: the ring of habitat drums 150 m out round the deck with its
+  ports lit here and there, six spokes in to it from the keel, radiators, aerials, docking arms with a tender berthed at one, and the
+  laboratory drums on the axle. You see the ring all round the sky from the deck, and the menu picture shows the whole wheel (431).
+- Every map: the power switch's cable runs up the wall through a junction box to the ceiling (485).
+- Fire burns with tongues of flame over a bed of coals, with sparks and smoke, and leaves char behind (483).
+- Weapons: the Sleeve Gun's grip and reload (469), the Spring Blade held the right way round in third person (471), and the
+  Colburn's belt feed with its tray, pawls and the cover you lift to load it (486).
+
 ## 1.3.33 (13 December 2026) The weapon tube after it moves
 
 - The weapon tube can be bought again after it has moved away and come back. Its own glass hid it from you once it had moved (487).
