@@ -2,6 +2,49 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.35 (17 December 2026) Vrana as it was, and more detail on every map's props
+
+- Vrana is back as you liked it (450): the transmitter in the mountain valley, the Mast the storm keeps striking, the yard, the dam
+  and the canal, the sluice and the two governors that bring the high tension on, and the plates and rides it powers. It keeps
+  everything made since: the Graveforge stands free from the start as on every map, and its secrets reward you the way the other
+  maps' do. Its menu picture is the meadow view again, the Mast's red lamps burning.
+- Vrana takes in the remake's best ideas too (your note in the review book: "bring in some of the newer concepts to the older
+  map"). Its three traps: the horn gap across the east bank (where the shock line was), the spark gun high on the transmitter hall's
+  north wall, firing on the dead in the hall, and the interlock, a high-tension door that slams across the doorway from the hall to
+  the helix house. The works road's fire line and the valve works' shock line make way for them (six traps a map).
+- Vrana's five lightning rods, from the remake: in the west field, the meadow, the coal yard, the chapel yard and at the dam's foot.
+  Once the dam's high tension is on, buy one (750) and its winch runs it up: for half a minute the storm comes down on it every few
+  seconds and burns the dead around it (stand clear yourself). Then it winds down and cools before it can go up again.
+- Vrana's loudspeakers, from the remake: on their poles down the valley (the halt, the meadow, the compound, the village lane, the
+  coal yard and the dam's foot) they carry the station's interval signal and the night announcer while the high tension is on, until
+  the station is silenced.
+- Every map's props have more to them (484, 473). The Exchange: the operators' chairs on their swivels, the lockers, the stove, the
+  drums, the pews, pulpit and font, the tomb and the graves, the trolley, the pump, the barrels and the roof light. Corrie Seven: the
+  chart wall, the ice blocks, the jacket, the tents and the pole lamps. Kaldvik Array: the guy anchors, the crate stacks, the tub, the
+  boat, the gate posts, the coal barrow and the barograph.
+- The Undertow: the anchor rack, the engine parts, the drums in the mud, the plate heap and the old boiler. The Ninth Coach: the cab
+  seat, the guard's desk, the oil tank, the name boards and the gas lamps. Saint-Brine: the smoke pit, the graves, the keel blocks,
+  the sails and the pulpit. Halite: the salt heaps, the sledge, the hay bales, the yard lamps, the miners' kit and the salt bench.
+- Haldane's: the palms, the coal heap, the cartons and the dynamo. Perihelion: the spin gauge with its lamps and speaking tube, and
+  the solar vanes on their gear heads with their panels, one cracked. Fathom: the floodlight masts with their stays, step irons and
+  lamp heads, the ballast pumps with their motors, couplings, valves and gauges, the galley's swill bin and mop bucket, and the
+  torpedo spares rack with its propellers, fins and a crate of gyros.
+- Flume Camp: the hay stack tied in its bales with the fork leant on it, the boiler house's duplex feed pump with its valve gear,
+  air vessel and stop valve, and the sawdust heap with its shovel and, at last, its barrow. The Albatross: the riggers' benches with
+  their vices, tools and tool boards, and the buy racks on her back built like her own girders.
+- Ashfall: the star charts and their shelf, the weather office's cabinet with its barographs and barometer, the range's targets
+  melted through before their sand butt, the burn bath with its sling, the ward screens, the plugging gun on its swing arm, the ash
+  drifts and what they half bury, the eruption board with the station drawn on it and the siren's key, the big valves on their lagged
+  risers, and the fireclay bin with its moulds.
+- Room to step off at the top of the stairs (the change from 1.3.31 had not reached these maps): Saint-Brine's stair up into the
+  lighthouse's lantern, and the Albatross's last flights up the climbs into the hatches in her back. The Albatross's deck lamp by the
+  hatch stairs stands clear of them.
+- The dead that come down out of the girders into the Albatross's crew quarters land on the open floor now. They used to come
+  down beside the forward climb's stair, where there is no floor to walk off, and stood there stuck.
+- Haldane's mannequins step down off their daises and come for you again. When one woke, the dummy it replaced was only hidden and
+  its body stayed on the dais, so the mannequin could find no way off and stood there, and the mannequins' round could drag on for
+  many minutes. An empty dais no longer holds an invisible dummy you bump into either.
+
 ## 1.3.34 (17 December 2026) The Ninth Coach, Flume Camp and Ashfall from your reports, and real fire
 
 - The Ninth Coach: the doors onto the platform open only at a halt, and every halt has its own Graveforge (493). She stands at a halt
