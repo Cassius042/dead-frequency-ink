@@ -2,6 +2,75 @@
 
 Newest first. The launcher shows this list. One section per release: `## 1.2.3 (date) title`, then one line per change.
 
+## 1.3.36 (17 December 2026) Everything from the last report, fixed
+
+Your word on the 1.3.35 report: "dont ever leave stuff for later, fix it all". Every item on it is done here, and so is everything
+found on the way.
+
+- The great ones no longer shrug off rifles and pistols. Every boss wore armour on its head and chest two and a half times its own
+  health, so it never broke: a rifle's or a pistol's every hit there did a fifth of its damage, while a shotgun's pellets on the limbs
+  and the wonder weapons went round it. In a soak a Harrow took five minutes to take a quarter off the Slagman. Their armour is now
+  about half their health: it breaks with its clank part way through the fight, and every gun needs about the same to bring them
+  down. The Pillar's salt is softer between its splits (it has no opening there, as the others do) and each shard that crawls back
+  gives it less. The Bull, the Pillar, the Announcer and the Slagman were the long ones. Vrana's Announcer still ran twice as long as
+  the rest: his hide is softer when shut, he stands open four and a half seconds after his horn burns out (five when a Jammer chokes
+  it) and each broadcast calls in one of the dead, not three.
+- The great ones take the drops, the ladders and the hops the rest of the dead take. They never did: where their way to you went
+  down a drop or up a ladder they stood at its head for good, and the round never ended (the Pillar stood thirteen minutes at the top
+  of Halite's ore-bin drop with the crew on the level below; the Albatross's boss round that once never ended). And a great one
+  that cannot get on for a while comes round another way, as one shut out by a door already did.
+- The dead no longer stand still over or under you. Any of them that came within a metre of you on the plan stopped walking, even
+  with a floor between (a mannequin stood on Haldane's stockroom floor right over the crew in the boiler room below); now they only
+  stop when they are at you, and otherwise keep to their way to the stairs.
+- The dead no longer stand pressed into a corner on their way. Looking a few steps ahead, their straight line could cut the corner of a
+  spot they may not step on; they then got on only sideways, and a small shove held them there (the Albatross's tilt held one in her
+  galley, the crowd one at Haldane's escalator gate). The line keeps to open floor all the way now.
+- The dead coming up to a window from outside no longer stand caught in a corner of whatever lies out there. Shoved off their line by
+  the crowd, one could end against the wreck on Fathom's seabed with its way in blocked, and stood there half a minute until the game
+  moved it; now one that stalls there makes for a spot near by from which the way in is clear, and goes on from there.
+- Every gun trap's beam shows now. The heliostat's sun, the burning glass, Ashfall's lava gun and the Ninth Coach's flatcar gun drew a
+  line 12 mm thick, bowed like a rope, that nobody could see: now each is a straight ribbon of light in a glow, as wide as its trap
+  says, and Vrana's spark gun throws a crack of lightning.
+- Perihelion's eight runs no longer look alike: each has its own trade along the wall (stores, seedlings, battery cells, books, jars,
+  water, gas bottles, cables), its section's colour on its frames, its number over both its ends, and its own lamps. The ports are
+  bigger and the sun comes through them as shafts of light with bright patches on the deck.
+- Nothing floats any more. Every piece the map builds left hanging was fixed where it is made: on the Albatross 86 (the engine radiators,
+  the tail lamp, the hatch battens, the picture lights, the crate chains with real links, the well rungs, the ladders, the promenade
+  rail, the dresser rack opened with its plates and tins), Ashfall 32 (the lava-edge rocks and the lumps of crust at the lava falls' feet
+  standing on the lake's bed), Flume Camp 105 (a tie beam over every lantern, the brow stakes in the ground, the mangers' troughs, the
+  harness on its pegs, the wash on its lines), the Kaldvik Array 62, the Exchange 2 (the bell frame on its sills), Halite 86 (the icicles
+  hang from the vault, the ore chutes built square, the bells on their brackets) and the Undertow 73 (the portal crane's jib laced chord
+  to chord, the barge's strakes, the bunks against the cut bow, the transmitter cabinets opened so their valves show).
+- No player start has furniture on it or right beside it (seven starts on six maps did): the planner keeps a metre clear round each.
+- The weapon tube's reel had lost its pictures when the Graveforge's models moved; they are back, and the jam picture is drawn on its
+  own face.
+- The Albatross is bigger: the riggers' gangway runs through the gas cells from the after climb to the forward one, with a writing
+  room, a card room and the baggage room; the hoist has its own cage; the ballast station stands where its pipes meet it. Two gun
+  cases in the after engine cars stood over the window casings; they moved clear. The hatches in her back are railed on their south
+  side as well, and their decks run out to the east rail: from the after hatch's corner one could step through her cover onto the new
+  gangway's roof, walk along it and drop into the hold past every door.
+- Halite: the dead sent to the magazine's window no longer stand stuck behind it. The stables' old drift ran 9 m straight across the
+  magazine's drift, its salt wall 0.8 m behind the magazine's window, so the dead that came for that window walked into the wall. No
+  drift runs through another drift or into a room now: seven of them stop short, with their fall of salt and timber at the new end.
+- Haldane's: the escalator gates; the front hall has its vitrine.
+- Saint-Brine: the lighthouse lantern stair's barricade stands clear of the wall.
+- Flume Camp: the wash on the wash house lines is shirts, long johns, towels and socks, two pegs to each; it was rows of round cushions.
+- Ashfall: the lava lake no longer lies in light and dark blocks with straight edges. The lava's drawing picked its random numbers in a
+  way that lost its precision this far from the map's middle, so each patch of the pattern disagreed with the next along a straight line.
+  It picks them with whole-number maths now, exact everywhere; the lava that floods the works and the labs later in a game is drawn the
+  same way, and so are the fires and the stamp papers, which picked their numbers the same old way.
+- The Ninth Coach: two of the dead could meet head-on on a carriage's running board, each climbing on past the window the other was
+  making for, and stand there shoving each other for good (the board is 0.7 m wide). They now climb on at the side of their window
+  toward the carriage's nearer end, and two bound for different windows go by each other.
+- Corrie Seven: the snow-block windbreak reads as snow, the ice blocks are laid in offset courses, the lake's cracks show from the
+  shore, the frozen dead come by the size of the crew, the mammoth chamber's flight and the pony stalls moved, and the lake's islands
+  are bones, blocks and tusks.
+- Text: each map's quest has its own name and hints; 77 rooms have names (the Array, the Undertow, Flume Camp); the last riddles show
+  at Haldane's and Corrie Seven; every map's special round has lines for the crew and the operator; Perihelion's Forbidden is "Hard
+  Vacuum" and Ashfall's "The Fire Below" (both had another's name); the plates "The Light Kept" and "The Grey Buck"; the founders'
+  lines on Perihelion and Saint-Brine speak of the maps as they are now. The Array's aurora moved into the sky (the far distance cut it).
+- The last few of a round hurry to you when they are far off and out of sight, instead of walking the long way round.
+
 ## 1.3.35 (17 December 2026) Vrana as it was, and more detail on every map's props
 
 - Vrana is back as you liked it (450): the transmitter in the mountain valley, the Mast the storm keeps striking, the yard, the dam
